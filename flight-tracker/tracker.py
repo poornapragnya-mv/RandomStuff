@@ -4,6 +4,7 @@
   python tracker.py run        # scrape every site, append to prices.csv, show lowest
   python tracker.py add "Cebu Pacific" 3250   # record a price you saw by hand
   python tracker.py show       # lowest price per site + trend vs previous check
+  python tracker.py watch 3    # re-check every 3 hours until you press Ctrl+C
   python tracker.py links      # print search links to open yourself
 
 Scraping needs:  pip install playwright && playwright install chromium
@@ -74,6 +75,17 @@ def cmd_run():
     cmd_show()
 
 
+def cmd_watch(hours="3"):
+    import time
+    while True:
+        print(f"\n=== {datetime.now():%Y-%m-%d %H:%M} ===")
+        try:
+            cmd_run()
+        except Exception as e:
+            print("run failed:", e)
+        time.sleep(float(hours) * 3600)
+
+
 def cmd_add(site, price):
     append(site, int(price.replace(",", "")), "manual")
     print(f"Recorded {site}: ₱{int(price.replace(',', '')):,}")
@@ -110,7 +122,11 @@ def cmd_links():
 
 if __name__ == "__main__":
     a = sys.argv[1:]
-    {"run": cmd_run, "show": cmd_show, "links": cmd_links}.get(a[0] if a else "", lambda: None)() \
-        if (not a or a[0] != "add") else cmd_add(*a[1:3])
     if not a:
         print(__doc__)
+    elif a[0] == "add":
+        cmd_add(*a[1:3])
+    elif a[0] == "watch":
+        cmd_watch(*a[1:2])
+    else:
+        {"run": cmd_run, "show": cmd_show, "links": cmd_links}.get(a[0], lambda: print(__doc__))()
