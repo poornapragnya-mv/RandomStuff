@@ -18,7 +18,7 @@ CFG = json.loads((HERE / "config.json").read_text())
 CSV = HERE / "prices.csv"
 # Matches ₱3,250 / PHP 3,250.00 / PHP3250; ignores tiny numbers (taxes, fees).
 PRICE_RE = re.compile(r"(?:₱|PHP|Php)\s*([\d]{1,3}(?:,\d{3})+|\d{3,6})(?:\.\d{2})?")
-MIN_PLAUSIBLE = 800  # PHP, round trip; below this is almost certainly a fee fragment
+MIN_PLAUSIBLE = 300  # PHP; seat-sale fares can be ~₱400-500, below this is likely a fee fragment
 
 
 def url_for(site):
@@ -97,6 +97,10 @@ def cmd_show():
         print(f"  {site:<22} ₱{cur:>7,}  best ever ₱{min(p for _, p in h):,}{trend}  [{h[-1][0]}]")
     if ranked:
         print(f"\nCheapest now: {ranked[0][0]} at ₱{ranked[0][1][-1][1]:,}")
+        limit = CFG.get("alert_below")
+        for site, h in ranked:
+            if limit and h[-1][1] <= limit:
+                print(f"*** SALE ALERT: {site} at ₱{h[-1][1]:,} (<= ₱{limit:,}) - book now! ***")
 
 
 def cmd_links():

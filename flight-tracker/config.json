@@ -5,6 +5,7 @@
   "return": "2026-11-25",
   "adults": 1,
   "currency": "PHP",
+  "alert_below": 600,
   "sites": [
     {"name": "Cebu Pacific", "type": "airline",
      "url": "https://www.cebupacificair.com/"},
