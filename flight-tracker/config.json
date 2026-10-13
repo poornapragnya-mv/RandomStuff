@@ -1,0 +1,24 @@
+{
+  "origin": "CRK",
+  "destination": "CEB",
+  "depart": "2026-11-20",
+  "return": "2026-11-25",
+  "adults": 1,
+  "currency": "PHP",
+  "sites": [
+    {"name": "Cebu Pacific", "type": "airline",
+     "url": "https://www.cebupacificair.com/"},
+    {"name": "AirAsia Philippines", "type": "airline",
+     "url": "https://www.airasia.com/flights/search/?origin={origin}&destination={dest}&departDate={d_dmy}&returnDate={r_dmy}&adult={adults}&tripType=R"},
+    {"name": "Philippine Airlines", "type": "airline",
+     "url": "https://www.philippineairlines.com/"},
+    {"name": "Skyscanner PH", "type": "aggregator",
+     "url": "https://www.skyscanner.com.ph/transport/flights/{origin_l}/{dest_l}/{d_yymmdd}/{r_yymmdd}/?adultsv2={adults}"},
+    {"name": "Kayak PH", "type": "aggregator",
+     "url": "https://www.kayak.com.ph/flights/{origin}-{dest}/{depart}/{return}/{adults}adults"},
+    {"name": "Google Flights", "type": "aggregator",
+     "url": "https://www.google.com/travel/flights?q=Flights%20to%20{dest}%20from%20{origin}%20on%20{depart}%20through%20{return}"},
+    {"name": "Trip.com", "type": "aggregator",
+     "url": "https://ph.trip.com/flights/{origin_l}-to-{dest_l}/tickets-{origin_l}-{dest_l}/?dcity={origin_l}&acity={dest_l}&ddate={depart}&rdate={return}&flighttype=rt"}
+  ]
+}
