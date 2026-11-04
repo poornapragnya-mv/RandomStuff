@@ -1,0 +1,13 @@
+# Device data can contain serials/IMEI-adjacent props and personal app lists.
+inventory/*
+!inventory/.gitkeep
+backups/*
+!backups/.gitkeep
+firmware/*
+!firmware/.gitkeep
+logs/*
+!logs/.gitkeep
+ai/models/
+*.gguf
+*.key
+.env

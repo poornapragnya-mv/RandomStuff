@@ -1,0 +1,10 @@
+# Candidates only. Check each one against inventory/latest/packages-all.txt
+# before running scripts/02-debloat.sh. A package missing from your build is a no-op.
+# Format: <package> <disable|uninstall>
+com.facebook.appmanager       uninstall   # preinstalled Meta stub
+com.facebook.services         uninstall
+com.facebook.system           uninstall
+com.netflix.partner.activation uninstall
+com.oplus.statistics.rom      disable     # OEM usage statistics
+com.google.android.feedback   disable
+com.google.android.apps.wellbeing disable
