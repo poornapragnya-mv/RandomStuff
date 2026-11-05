@@ -3,13 +3,13 @@
 Goal: programs where the **return flight is paid** (and ideally the visa fee). Accommodation and food are optional.
 Applicant: Poornapragnya M Varakhedkar, Indian national, software engineer based in Tokyo.
 
-Last updated: 3 Oct 2026. Rows 1, 4, 5 and 6 are short trips of about a week. Facts come from web-search summaries of the official pages. The official sites were blocked from the research session, so re-check each one when the form opens.
+Last updated: 5 Nov 2026. Rows 1, 4, 5 and 6 are short trips of about a week. Facts come from web-search summaries of the official pages. The official sites were blocked from the research session, so re-check each one when the form opens.
 
 ## Shortlist
 
 | # | Program | Flight | Visa fee | Stay / food | Fee to apply | Window | Status |
 |---|---------|--------|----------|-------------|--------------|--------|--------|
-| 1 | [ICANN89 Fellowship](https://www.icann.org/fellowshipprogram): Vancouver, 14–17 Jun 2027 | **Paid by ICANN** | Not stated (assume self-paid) | Hotel paid + up to USD 500 per diem | None | Round opens **5 Nov 2026** | Answers drafted: [icann89-fellowship.md](icann89-fellowship.md) |
+| 1 | [ICANN90 Fellowship](https://www.icann.org/fellowshipprogram): **Adelaide, Australia, 30 Oct – 4 Nov 2027** (Annual General Meeting) | **Paid by ICANN** | Not stated (assume self-paid) | Hotel paid + up to USD 500 per diem | None | Round expected ~Mar 2027 | Answers drafted: [icann89-fellowship.md](icann89-fellowship.md). **ICANN89 (Vancouver) is a Policy Forum, open to Fellowship alumni only, so you're not eligible.** Do ICANN Learn course 102 now |
 | 2 | [Internet Society Fellowship 2027](https://www.internetsociety.org/fellowship/) (10 months + USD 5,000 project grant) | Travel support to one global/regional Internet event | Not stated | Not stated | None | Pre-training by **22 Nov 2026**, application by **18 Dec 2026** | **Open now.** You must enrol in the training yourself. Draft: [isoc-fellowship-2027.md](isoc-fellowship-2027.md) |
 | 3 | [ISOC Youth Ambassadors 2027](https://www.internetsociety.org/policy-programs/youth-ambassadors/) | Trip to a major Internet event | Not stated | Not stated | None | Last year 18 Nov – 2 Dec (2 weeks) | Answers drafted: [isoc-youth-ambassadors-2027.md](isoc-youth-ambassadors-2027.md). Age OK: you'll be 28 during the window |
 | 4 | [IAF Emerging Space Leaders Grant](https://www.iafastro.org/activities/next-generation/emerging-space-leaders-grant-programme/) (IAC 2027) | Fully funded last cycle | Unclear | Accommodation + allowance (last cycle) | None | 2027 call not out. Last deadline was 30 Jan | Age OK (21–35). Watch for call (~Nov–Dec) |
@@ -22,7 +22,7 @@ Ordered by when you apply. Stars rate how well each fits your goal of paid fligh
 
 | Fit | Program | Trip | Flight | Visa | Stay / food | Apply | Eligibility for you |
 |-----|---------|------|--------|------|-------------|-------|---------------------|
-| ★★★ | ICANN89 Fellowship | Vancouver, 14–17 Jun 2027 | Paid | No | Hotel + USD 500 | Opens 5 Nov 2026 | ✅ 21+ |
+| ★★★ | ICANN90 Fellowship | Adelaide (Australia), 30 Oct – 4 Nov 2027 | Paid | No | Hotel + USD 500 | ~Mar 2027 (ICANN89 is alumni-only) | ✅ 21+, first-time fellows need ICANN Learn course 102 |
 | ★★★ | [IAF Emerging Space Leaders](https://www.iafastro.org/activities/next-generation/emerging-space-leaders-grant-programme/) | IAC, Poznań (Poland), 27 Sep – 1 Oct 2027 | Paid (last cycle) | Unclear | Hotel + allowance | Call ~Nov–Dec, deadline ~end Jan 2027 | ✅ 21–35 |
 | ★★★ | [SGAC scholarships](https://spacegeneration.org/scholarships) (Space Generation Congress + IAC) | Poznań, late Sep 2027 | Paid for many | **Many cover the visa** | Hotel; some include meals | ~Apr–Jun 2027 (2026 delegate deadline was 31 May) | ✅ 18–35. Needs free SGAC membership |
 | ★★☆ | [UN/IAF Workshop](https://www.iafastro.org/events/un/iaf-workshop.html) (UNOOSA) | 2 days before IAC, Poznań | Funded for selected applicants from developing countries | No | Room and board may be covered | ~Spring 2027 | ✅ Indian citizen. Competitive; abstract helps |
@@ -58,4 +58,5 @@ Also ruled out: ROSCon diversity scholarship (a travel stipend only, and the vis
 
 - **ISOC Fellowship:** create an Internet Society account and enrol in the Pre-Fellowship Training. Finish it by 22 Nov. You also need to record a video of up to 3 minutes; a script is in the draft.
 - **Every form:** press Submit and tick the declarations yourself. I don't submit or sign anything on your behalf.
-- **Visas:** Canada (ICANN89) needs a visitor visa for Indian passport holders. Start as soon as you're selected.
+- **ICANN:** create an ICANN account and complete ICANN Learn course **102 Introduction to ICANN** before the ICANN90 round opens. The certificate is uploaded with the application.
+- **Visas:** Australia (ICANN90) needs a visitor visa for Indian passport holders. Start as soon as you're selected.

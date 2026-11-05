@@ -1,4 +1,11 @@
-# ICANN89 Fellowship: draft answers
+# ICANN Fellowship: draft answers (now aimed at ICANN90)
+
+> **Update 5 Nov 2026:** ICANN89 (Vancouver, June 2027) is a **Policy Forum**, and ICANN only lets Fellowship **alumni** apply to Policy Forums (source: ICANN fellowship FAQ and the ICANN86 round announcement). As a first-time applicant, your first chance is **ICANN90, the Annual General Meeting in Adelaide, Australia, 30 Oct – 4 Nov 2027**. Its round is expected to open around March 2027 (the equivalent 2026 round opened 19 Mar).
+>
+> **Before then:** create an ICANN account and complete **ICANN Learn course 102 "Introduction to ICANN"**. Download the certificate, because the application asks you to upload it.
+>
+> The answers below still apply. Swap "Vancouver/ICANN89" for "Adelaide/ICANN90" and the Canada visa for an Australia visitor visa.
+
 
 - **Event:** ICANN89 Policy Forum, Vancouver, Canada, 14–17 June 2027
 - **Round opens:** 5 Nov 2026 (check icann.org/fellowshipprogram for the closing date)
