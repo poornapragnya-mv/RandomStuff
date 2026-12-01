@@ -3,7 +3,7 @@
 Goal: programs where the **return flight is paid** (and ideally the visa fee). Accommodation and food are optional.
 Applicant: Poornapragnya M Varakhedkar, Indian national, software engineer based in Tokyo.
 
-Last updated: 5 Nov 2026. Rows 1, 4, 5 and 6 are short trips of about a week. Facts come from web-search summaries of the official pages. The official sites were blocked from the research session, so re-check each one when the form opens.
+Last updated: 1 Dec 2026. Rows 1, 4, 5 and 6 are short trips of about a week. Facts come from web-search summaries of the official pages. The official sites were blocked from the research session, so re-check each one when the form opens.
 
 ## Shortlist
 
@@ -12,7 +12,7 @@ Last updated: 5 Nov 2026. Rows 1, 4, 5 and 6 are short trips of about a week. Fa
 | 1 | [ICANN90 Fellowship](https://www.icann.org/fellowshipprogram): **Adelaide, Australia, 30 Oct – 4 Nov 2027** (Annual General Meeting) | **Paid by ICANN** | Not stated (assume self-paid) | Hotel paid + up to USD 500 per diem | None | Round expected ~Mar 2027 | Answers drafted: [icann89-fellowship.md](icann89-fellowship.md). **ICANN89 (Vancouver) is a Policy Forum, open to Fellowship alumni only, so you're not eligible.** Do ICANN Learn course 102 now |
 | 2 | [Internet Society Fellowship 2027](https://www.internetsociety.org/fellowship/) (10 months + USD 5,000 project grant) | Travel support to one global/regional Internet event | Not stated | Not stated | None | Pre-training by **22 Nov 2026**, application by **18 Dec 2026** | **Open now.** You must enrol in the training yourself. Draft: [isoc-fellowship-2027.md](isoc-fellowship-2027.md) |
 | 3 | [ISOC Youth Ambassadors 2027](https://www.internetsociety.org/policy-programs/youth-ambassadors/) | Trip to a major Internet event | Not stated | Not stated | None | Last year 18 Nov – 2 Dec (2 weeks) | Answers drafted: [isoc-youth-ambassadors-2027.md](isoc-youth-ambassadors-2027.md). Age OK: you'll be 28 during the window |
-| 4 | [IAF Emerging Space Leaders Grant](https://www.iafastro.org/activities/next-generation/emerging-space-leaders-grant-programme/) (IAC 2027) | Fully funded last cycle | Unclear | Accommodation + allowance (last cycle) | None | 2027 call not out. Last deadline was 30 Jan | Age OK (21–35). Watch for call (~Nov–Dec) |
+| 4 | [IAF Emerging Space Leaders Grant](https://www.iafastro.org/activities/next-generation/emerging-space-leaders-grant-programme/) (IAC 2027) | Fully funded last cycle | Unclear | Accommodation + allowance (last cycle) | None | 2027 call not out. Last deadline was 30 Jan | **OPEN: IAF deadline 31 Jan 2027, SGAC endorsement 25 Dec 2026.** Draft: [iaf-esl-2027.md](iaf-esl-2027.md) |
 | 5 | [APrIGF 2027 Fellowship](https://ap.rigf.asia/category/fellowship/): Asia-Pacific Internet governance forum, 3–4 days | Economy airfare reimbursed (you buy the ticket first) | Not stated | Check the 2027 guideline | None | 2026 call was around Apr–May. Watch for 2027 | Not started |
 | 6 | APSIG 2027 Fellowship: Asia-Pacific Internet governance school, about 5 days | Airfare reimbursed | **Visa fee reimbursed** | Twin-share room + meals | None | 2026 deadline was 21 Aug. Watch for 2027 | Not started |
 
@@ -23,7 +23,7 @@ Ordered by when you apply. Stars rate how well each fits your goal of paid fligh
 | Fit | Program | Trip | Flight | Visa | Stay / food | Apply | Eligibility for you |
 |-----|---------|------|--------|------|-------------|-------|---------------------|
 | ★★★ | ICANN90 Fellowship | Adelaide (Australia), 30 Oct – 4 Nov 2027 | Paid | No | Hotel + USD 500 | ~Mar 2027 (ICANN89 is alumni-only) | ✅ 21+, first-time fellows need ICANN Learn course 102 |
-| ★★★ | [IAF Emerging Space Leaders](https://www.iafastro.org/activities/next-generation/emerging-space-leaders-grant-programme/) | IAC, Poznań (Poland), 27 Sep – 1 Oct 2027 | Paid (last cycle) | Unclear | Hotel + allowance | Call ~Nov–Dec, deadline ~end Jan 2027 | ✅ 21–35 |
+| ★★★ | [IAF Emerging Space Leaders](https://www.iafastro.org/activities/next-generation/emerging-space-leaders-grant-programme/) | IAC, Poznań (Poland), 27 Sep – 1 Oct 2027 | Paid (last cycle) | Unclear | Hotel + allowance | **OPEN, deadline 31 Jan 2027** (SGAC endorsement 25 Dec) | ✅ 21–35 |
 | ★★★ | [SGAC scholarships](https://spacegeneration.org/scholarships) (Space Generation Congress + IAC) | Poznań, late Sep 2027 | Paid for many | **Many cover the visa** | Hotel; some include meals | ~Apr–Jun 2027 (2026 delegate deadline was 31 May) | ✅ 18–35. Needs free SGAC membership |
 | ★★☆ | [UN/IAF Workshop](https://www.iafastro.org/events/un/iaf-workshop.html) (UNOOSA) | 2 days before IAC, Poznań | Funded for selected applicants from developing countries | No | Room and board may be covered | ~Spring 2027 | ✅ Indian citizen. Competitive; abstract helps |
 | ★★☆ | [ASEF youth programmes](https://asef.org/) (Young Leaders Summit, S&T Diplomacy Summit, etc.) | Asia or Europe, about 5 days | Travel **subsidy** (may not cover the full fare) | No | Hotel + meals | Calls usually ~Mar–Jun | ✅ 18–30, ASEM citizen (India). You turn 29 on 8 Nov 2027 |
