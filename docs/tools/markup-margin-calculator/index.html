@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markup vs Margin Calculator (with Conversion Table) | MakerMargin</title>
+<meta name="description" content="Free markup and margin calculator. Enter a cost and a markup, margin or price to get the other two, plus a markup-to-margin conversion table.">
+<link rel="canonical" href="https://poornapragnya-mv.github.io/RandomStuff/tools/markup-margin-calculator/">
+
+<meta name="theme-color" content="#FBF7F0">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MakerMargin">
+<meta property="og:title" content="Markup vs margin calculator">
+<meta property="og:description" content="Free markup and margin calculator. Enter a cost and a markup, margin or price to get the other two, plus a markup-to-margin conversion table.">
+<meta property="og:url" content="https://poornapragnya-mv.github.io/RandomStuff/tools/markup-margin-calculator/">
+<meta property="og:image" content="https://poornapragnya-mv.github.io/RandomStuff/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="manifest" href="../../site.webmanifest">
+<link rel="preload" href="../../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/site.css?v=54742f36">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Markup vs margin calculator","url":"https://poornapragnya-mv.github.io/RandomStuff/tools/markup-margin-calculator/","description":"Free markup and margin calculator. Enter a cost and a markup, margin or price to get the other two, plus a markup-to-margin conversion table.","applicationCategory":"BusinessApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"MakerMargin","url":"https://poornapragnya-mv.github.io/RandomStuff/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://poornapragnya-mv.github.io/RandomStuff/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://poornapragnya-mv.github.io/RandomStuff/tools/"},{"@type":"ListItem","position":3,"name":"Markup & margin","item":"https://poornapragnya-mv.github.io/RandomStuff/tools/markup-margin-calculator/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is a 100% markup a 50% margin?","acceptedAnswer":{"@type":"Answer","text":"Yes. Doubling your cost (100% markup) means half the selling price is profit, which is a 50% margin."}},{"@type":"Question","name":"Can margin be more than 100%?","acceptedAnswer":{"@type":"Answer","text":"No. Margin is a share of the price, so it is always below 100%. Markup has no upper limit."}},{"@type":"Question","name":"What margin should a handmade business aim for?","acceptedAnswer":{"@type":"Answer","text":"If labor is already in your cost, a 30–50% margin on retail sales is a healthy range, and it leaves room for wholesale and discounts. If labor is not in your cost, you need much more."}}]}</script>
+
+</head>
+<body class="tool">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../../" aria-label="MakerMargin home"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+  <path d="M6 8.5A2.5 2.5 0 0 1 8.5 6h12.1c.66 0 1.3.26 1.77.73l11.9 11.9a2.5 2.5 0 0 1 0 3.54l-12.1 12.1a2.5 2.5 0 0 1-3.54 0L6.73 22.37A2.5 2.5 0 0 1 6 20.6z" fill="var(--accent)"/>
+  <path d="M9.5 10.2a.7.7 0 0 1 .7-.7h9.9l11.1 11.1-10.6 10.6L9.5 20.1z" fill="none" stroke="var(--paper)" stroke-width="1.3" stroke-dasharray="2.2 2" stroke-linejoin="round"/>
+  <circle cx="14.5" cy="14.5" r="2.4" fill="var(--paper)"/>
+</svg><span class="brand-name">Maker<span>Margin</span></span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="sr-only">Menu</span><span class="bars" aria-hidden="true"></span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul><li><a href="../../tools/" aria-current="page">Calculators</a></li><li><a href="../../guides/">Guides</a></li><li><a href="../../workbook/">Workbook</a></li><li><a href="../../my-products/">My products</a></li></ul>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../../tools/">Calculators</a></li><li aria-current="page">Markup &amp; margin</li></ol></nav>
+<a class="mobile-sum" href="#res-h" data-mobile-sum><span class="mobile-sum-k">Selling price</span><span class="mobile-sum-v" data-out="price" data-fmt="money">-</span><span class="mobile-sum-go">Details ↓</span></a>
+<section class="tool-hero wrap">
+  <p class="eyebrow"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 5 5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg> Free calculator · Updated December 2026</p>
+  <h1>Markup vs margin calculator</h1>
+  <p class="lede">A 50% markup is not a 50% margin. Enter a cost and any one of markup, margin or price, and see the other two.</p>
+</section>
+<div class="wrap tool-grid">
+  <form class="calc" data-tool="markup" novalidate aria-label="Markup vs margin calculator inputs">
+    <div class="field field-currency"><label for="f-currency-137">Currency</label>
+<select id="f-currency-137" name="currency"><option value="USD" selected>US dollar ($)</option><option value="GBP">British pound (£)</option><option value="EUR">Euro (€)</option><option value="CAD">Canadian dollar (CA$)</option><option value="AUD">Australian dollar (A$)</option><option value="NZD">New Zealand dollar (NZ$)</option><option value="INR">Indian rupee (₹)</option><option value="ZAR">South African rand (R)</option><option value="SGD">Singapore dollar (S$)</option><option value="JPY">Japanese yen (¥)</option><option value="PHP">Philippine peso (₱)</option><option value="MXN">Mexican peso (MX$)</option><option value="BRL">Brazilian real (R$)</option></select></div>
+<fieldset class="group"><legend>Calculate</legend><div class="fields">
+<div class="field"><label for="f-cost-138">Cost</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-cost-138" name="cost" value="12" inputmode="decimal" step="0.01" min="0"></div></div>
+<fieldset class="field field-wide seg-field"><legend>I know the…</legend><div class="segmented" role="radiogroup"><input type="radio" id="f-modemarkup-140" name="mode" value="markup" checked><label for="f-modemarkup-140">Markup %</label><input type="radio" id="f-modemargin-141" name="mode" value="margin"><label for="f-modemargin-141">Margin %</label><input type="radio" id="f-modeprice-142" name="mode" value="price"><label for="f-modeprice-142">Selling price</label></div></fieldset>
+<div class="field"><label for="f-value-143">Value</label>
+<div class="input has-suf"><input type="number" id="f-value-143" name="value" value="100" inputmode="decimal" step="0.01" min="0" aria-describedby="f-value-143-h"><span class="affix affix-end"><span data-mode-suffix>%</span></span></div><p class="help" id="f-value-143-h">Markup or margin as a percent, or the selling price.</p></div>
+</div></fieldset>
+  </form>
+  <aside class="results" aria-labelledby="res-h">
+    <div class="receipt">
+      <h2 id="res-h" class="receipt-title">Result</h2>
+      <div class="warn" data-warn hidden></div>
+      <div aria-live="polite"><dl class="headline"><div class="out out-big"><dt>Selling price</dt><dd data-out="price" data-fmt="money">-</dd></div><div class="out out-big"><dt>Profit</dt><dd data-out="profit" data-fmt="money">-</dd></div></dl>
+<dl class="outs"><div class="out"><dt>Markup</dt><dd data-out="markupPct" data-fmt="pctRaw">-</dd></div><div class="out"><dt>Margin</dt><dd data-out="marginPct" data-fmt="pctRaw">-</dd></div></dl></div>
+      <div class="result-actions">
+  
+  <div class="action-links"><button type="button" class="link-btn" data-copy-link>Copy link to these numbers</button><button type="button" class="link-btn" data-print>Print</button><button type="button" class="link-btn" data-reset>Reset</button></div>
+  <p class="toast" role="status" aria-live="polite" data-toast></p>
+</div>
+    </div>
+  </aside>
+</div>
+
+<article class="wrap prose-wrap"><div class="prose">
+
+<h2>The difference in one sentence</h2>
+<p><strong>Markup</strong> is profit as a percentage of <em>cost</em>. <strong>Margin</strong> is profit as a percentage of the <em>selling price</em>. They describe the same profit from different starting points, so margin is always the smaller number.</p>
+<ul>
+<li>Markup % = (price − cost) ÷ cost × 100</li>
+<li>Margin % = (price − cost) ÷ price × 100</li>
+<li>Price from markup = cost × (1 + markup ÷ 100)</li>
+<li>Price from margin = cost ÷ (1 − margin ÷ 100)</li>
+</ul>
+<h2>Markup to margin conversion table</h2>
+<table>
+<thead><tr><th>Markup</th><th>Margin</th><th>Price multiplier</th></tr></thead>
+<tbody>
+<tr><td>25%</td><td>20.0%</td><td>× 1.25</td></tr>
+<tr><td>33.3%</td><td>25.0%</td><td>× 1.33</td></tr>
+<tr><td>50%</td><td>33.3%</td><td>× 1.5</td></tr>
+<tr><td>66.7%</td><td>40.0%</td><td>× 1.67</td></tr>
+<tr><td>100%</td><td>50.0%</td><td>× 2</td></tr>
+<tr><td>150%</td><td>60.0%</td><td>× 2.5</td></tr>
+<tr><td>200%</td><td>66.7%</td><td>× 3</td></tr>
+<tr><td>300%</td><td>75.0%</td><td>× 4</td></tr>
+</tbody></table>
+<h2>Why makers should think in margin</h2>
+<p>Platform fees, discounts and wholesale terms are all percentages of the <em>price</em>. If you know your margin, you can see at a glance whether a 20% off sale or a 12% Offsite Ads fee still leaves you a profit. With a 33% margin, a 20% discount leaves you with less than 14%, before any fees.</p>
+</div>
+<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">Frequently asked questions</h2>
+  <details><summary>Is a 100% markup a 50% margin?</summary><div class="faq-a"><p>Yes. Doubling your cost (100% markup) means half the selling price is profit, which is a 50% margin.</p></div></details>
+<details><summary>Can margin be more than 100%?</summary><div class="faq-a"><p>No. Margin is a share of the price, so it is always below 100%. Markup has no upper limit.</p></div></details>
+<details><summary>What margin should a handmade business aim for?</summary><div class="faq-a"><p>If labor is already in your cost, a 30–50% margin on retail sales is a healthy range, and it leaves room for wholesale and discounts. If labor is not in your cost, you need much more.</p></div></details>
+  </section>
+<p class="read-more"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5A1.5 1.5 0 0 1 5.5 3H11v17H5.5A1.5 1.5 0 0 1 4 18.5zM20 4.5A1.5 1.5 0 0 0 18.5 3H13v17h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg> Read the full guide: <a href="../../guides/markup-vs-margin/">Markup vs margin: the mistake that costs makers money</a></p>
+</article>
+<div class="wrap"><aside class="cta cta-band">
+  <div class="cta-icon"><svg class="icon icon-lg" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M4 9h16M4 15h16M10 3v18"/></svg></div>
+  <div class="cta-body"><h2 class="cta-title">Take your pricing offline</h2><p>Download the free MakerMargin Starter Workbook: the same pricing formulas as these calculators, for your whole product list. Works in Excel, Google Sheets, LibreOffice and Numbers.</p></div>
+  <a class="btn btn-primary" href="../../workbook/">Get the free workbook</a>
+</aside><section class="related"><h2>Related calculators</h2><div class="tool-cards tool-cards-sm"><a class="tool-card" href="../../tools/handmade-pricing-calculator/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4.5A1.5 1.5 0 0 1 4.5 3h6.4l9.6 9.6-7.9 7.9L3 10.9z"/><circle cx="7.5" cy="7.5" r="1.4"/></svg><span class="tool-card-name">Handmade Pricing Calculator</span><span class="tool-card-blurb">Materials, time and overhead in. Wholesale, retail and your real hourly pay out.</span></a><a class="tool-card" href="../../tools/etsy-fee-calculator/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14v18l-2.3-1.5L14.3 21 12 19.5 9.7 21l-2.4-1.5L5 21z"/><path d="M8.5 8h7M8.5 11.5h7M8.5 15h4"/></svg><span class="tool-card-name">Etsy Fee & Profit Calculator</span><span class="tool-card-blurb">Every Etsy fee by country, including Offsite Ads, plus the price you need for a target profit.</span></a><a class="tool-card" href="../../tools/maker-hourly-rate-calculator/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg><span class="tool-card-name">Maker Hourly Rate Calculator</span><span class="tool-card-blurb">Work backwards from the income you want to the hourly rate you must charge.</span></a></div></section></div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="../../"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+  <path d="M6 8.5A2.5 2.5 0 0 1 8.5 6h12.1c.66 0 1.3.26 1.77.73l11.9 11.9a2.5 2.5 0 0 1 0 3.54l-12.1 12.1a2.5 2.5 0 0 1-3.54 0L6.73 22.37A2.5 2.5 0 0 1 6 20.6z" fill="var(--accent)"/>
+  <path d="M9.5 10.2a.7.7 0 0 1 .7-.7h9.9l11.1 11.1-10.6 10.6L9.5 20.1z" fill="none" stroke="var(--paper)" stroke-width="1.3" stroke-dasharray="2.2 2" stroke-linejoin="round"/>
+  <circle cx="14.5" cy="14.5" r="2.4" fill="var(--paper)"/>
+</svg><span class="brand-name">Maker<span>Margin</span></span></a>
+      <p>Free, private pricing tools for people who make things by hand and sell them. No sign-up. Your numbers never leave your browser.</p>
+    </div>
+    <div><h2 class="footer-h">Calculators</h2><ul><li><a href="../../tools/handmade-pricing-calculator/">Pricing</a></li><li><a href="../../tools/etsy-fee-calculator/">Etsy fees</a></li><li><a href="../../tools/crochet-pricing-calculator/">Crochet</a></li><li><a href="../../tools/candle-cost-calculator/">Candles</a></li><li><a href="../../tools/resin-calculator/">Resin</a></li><li><a href="../../tools/3d-print-cost-calculator/">3D printing</a></li></ul></div>
+    <div><h2 class="footer-h">More tools</h2><ul><li><a href="../../tools/markup-margin-calculator/">Markup & margin</a></li><li><a href="../../tools/maker-hourly-rate-calculator/">Hourly rate</a></li><li><a href="../../tools/craft-fair-break-even-calculator/">Craft fairs</a></li><li><a href="../../my-products/">My products</a></li><li><a href="../../workbook/">Workbook</a></li></ul></div>
+    <div><h2 class="footer-h">MakerMargin</h2><ul><li><a href="../../guides/">Guides</a></li><li><a href="../../resources/">Seller resources</a></li><li><a href="../../about/">About</a></li><li><a href="../../contact/">Contact</a></li><li><a href="../../privacy/">Privacy</a></li><li><a href="../../terms/">Terms</a></li></ul></div>
+  </div>
+  <div class="wrap footer-base"><p>&copy; 2026 MakerMargin. Calculators give estimates; check fees with each platform before you rely on them.</p></div>
+</footer>
+<script type="module" src="../../assets/js/app.js?v=54742f36"></script>
+<script type="module" src="../../assets/js/tools.js?v=54742f36"></script>
+
+</body>
+</html>

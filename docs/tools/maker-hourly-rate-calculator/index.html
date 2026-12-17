@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hourly Rate Calculator for Makers &amp; Crafters | MakerMargin</title>
+<meta name="description" content="Work out the hourly rate you need to charge for handmade work, from the income you want, your expenses, taxes and the hours you actually spend making.">
+<link rel="canonical" href="https://poornapragnya-mv.github.io/RandomStuff/tools/maker-hourly-rate-calculator/">
+
+<meta name="theme-color" content="#FBF7F0">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MakerMargin">
+<meta property="og:title" content="Maker hourly rate calculator">
+<meta property="og:description" content="Work out the hourly rate you need to charge for handmade work, from the income you want, your expenses, taxes and the hours you actually spend making.">
+<meta property="og:url" content="https://poornapragnya-mv.github.io/RandomStuff/tools/maker-hourly-rate-calculator/">
+<meta property="og:image" content="https://poornapragnya-mv.github.io/RandomStuff/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="manifest" href="../../site.webmanifest">
+<link rel="preload" href="../../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/site.css?v=54742f36">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Maker hourly rate calculator","url":"https://poornapragnya-mv.github.io/RandomStuff/tools/maker-hourly-rate-calculator/","description":"Work out the hourly rate you need to charge for handmade work, from the income you want, your expenses, taxes and the hours you actually spend making.","applicationCategory":"BusinessApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"MakerMargin","url":"https://poornapragnya-mv.github.io/RandomStuff/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://poornapragnya-mv.github.io/RandomStuff/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://poornapragnya-mv.github.io/RandomStuff/tools/"},{"@type":"ListItem","position":3,"name":"Hourly rate","item":"https://poornapragnya-mv.github.io/RandomStuff/tools/maker-hourly-rate-calculator/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What hourly rate should a crafter charge?","acceptedAnswer":{"@type":"Answer","text":"It depends on your income goal and how many hours you can actually spend making. Many part-time makers find they need $25–$40 per making hour to clear a modest income after tax, costs and admin time."}},{"@type":"Question","name":"Should I charge minimum wage for handmade items?","acceptedAnswer":{"@type":"Answer","text":"Minimum wage is a floor, not a target. Remember that it applies to making time only; your admin hours also need paying, which this calculator accounts for."}},{"@type":"Question","name":"Is this tax advice?","acceptedAnswer":{"@type":"Answer","text":"No. The tax rate is a rough planning number. Rates and rules depend on where you live; a local accountant or tax office can give you the right figure."}}]}</script>
+
+</head>
+<body class="tool">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../../" aria-label="MakerMargin home"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+  <path d="M6 8.5A2.5 2.5 0 0 1 8.5 6h12.1c.66 0 1.3.26 1.77.73l11.9 11.9a2.5 2.5 0 0 1 0 3.54l-12.1 12.1a2.5 2.5 0 0 1-3.54 0L6.73 22.37A2.5 2.5 0 0 1 6 20.6z" fill="var(--accent)"/>
+  <path d="M9.5 10.2a.7.7 0 0 1 .7-.7h9.9l11.1 11.1-10.6 10.6L9.5 20.1z" fill="none" stroke="var(--paper)" stroke-width="1.3" stroke-dasharray="2.2 2" stroke-linejoin="round"/>
+  <circle cx="14.5" cy="14.5" r="2.4" fill="var(--paper)"/>
+</svg><span class="brand-name">Maker<span>Margin</span></span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="sr-only">Menu</span><span class="bars" aria-hidden="true"></span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul><li><a href="../../tools/" aria-current="page">Calculators</a></li><li><a href="../../guides/">Guides</a></li><li><a href="../../workbook/">Workbook</a></li><li><a href="../../my-products/">My products</a></li></ul>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../../tools/">Calculators</a></li><li aria-current="page">Hourly rate</li></ol></nav>
+<a class="mobile-sum" href="#res-h" data-mobile-sum><span class="mobile-sum-k">Charge per making hour</span><span class="mobile-sum-v" data-out="perMakingHour" data-fmt="money">-</span><span class="mobile-sum-go">Details ↓</span></a>
+<section class="tool-hero wrap">
+  <p class="eyebrow"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg> Free calculator · Updated December 2026</p>
+  <h1>Maker hourly rate calculator</h1>
+  <p class="lede">Start with the income you want, then account for taxes, business costs and the hours that go into marketing and admin. The result is the rate to charge for making time.</p>
+</section>
+<div class="wrap tool-grid">
+  <form class="calc" data-tool="hourly" novalidate aria-label="Maker hourly rate calculator inputs">
+    <div class="field field-currency"><label for="f-currency-144">Currency</label>
+<select id="f-currency-144" name="currency"><option value="USD" selected>US dollar ($)</option><option value="GBP">British pound (£)</option><option value="EUR">Euro (€)</option><option value="CAD">Canadian dollar (CA$)</option><option value="AUD">Australian dollar (A$)</option><option value="NZD">New Zealand dollar (NZ$)</option><option value="INR">Indian rupee (₹)</option><option value="ZAR">South African rand (R)</option><option value="SGD">Singapore dollar (S$)</option><option value="JPY">Japanese yen (¥)</option><option value="PHP">Philippine peso (₱)</option><option value="MXN">Mexican peso (MX$)</option><option value="BRL">Brazilian real (R$)</option></select></div>
+<fieldset class="group"><legend>Income goal</legend><div class="fields">
+<div class="field"><label for="f-income-145">Take-home income you want per year</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-income-145" name="income" value="24000" inputmode="decimal" step="100" min="0" aria-describedby="f-income-145-h"></div><p class="help" id="f-income-145-h">What you want to keep after tax and expenses.</p></div>
+<div class="field"><label for="f-expenses-146">Yearly business expenses</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-expenses-146" name="expenses" value="2400" inputmode="decimal" step="50" min="0" aria-describedby="f-expenses-146-h"></div><p class="help" id="f-expenses-146-h">Not materials. Equipment, software, fees, studio, insurance, craft-fair booths.</p></div>
+<div class="field"><label for="f-taxPct-147">Income tax & self-employment tax</label>
+<div class="input has-suf"><input type="number" id="f-taxPct-147" name="taxPct" value="20" inputmode="decimal" step="1" min="0" max="90" aria-describedby="f-taxPct-147-h"><span class="affix affix-end">%</span></div><p class="help" id="f-taxPct-147-h">Your rough combined rate. Ask a local accountant if unsure.</p></div>
+</div></fieldset>
+<fieldset class="group"><legend>Time</legend><div class="fields">
+<div class="field"><label for="f-hoursPerWeek-148">Hours you work per week</label>
+<div class="input has-suf"><input type="number" id="f-hoursPerWeek-148" name="hoursPerWeek" value="30" inputmode="decimal" step="1" min="0"><span class="affix affix-end">hours</span></div></div>
+<div class="field"><label for="f-weeksOff-149">Weeks off per year</label>
+<div class="input has-suf"><input type="number" id="f-weeksOff-149" name="weeksOff" value="4" inputmode="decimal" step="1" min="0" max="52"><span class="affix affix-end">weeks</span></div></div>
+<div class="field"><label for="f-makingPct-150">Share of time spent making</label>
+<div class="input has-suf"><input type="number" id="f-makingPct-150" name="makingPct" value="60" inputmode="decimal" step="5" min="0" max="100" aria-describedby="f-makingPct-150-h"><span class="affix affix-end">%</span></div><p class="help" id="f-makingPct-150-h">The rest goes on photos, listings, social media, emails, packing and bookkeeping. 50–70% is common.</p></div>
+</div></fieldset>
+  </form>
+  <aside class="results" aria-labelledby="res-h">
+    <div class="receipt">
+      <h2 id="res-h" class="receipt-title">Your rate</h2>
+      <div class="warn" data-warn hidden></div>
+      <div aria-live="polite"><dl class="headline"><div class="out out-big"><dt>Charge per making hour</dt><dd data-out="perMakingHour" data-fmt="money">-</dd></div><div class="out out-big"><dt>Per hour worked</dt><dd data-out="perHourWorked" data-fmt="money">-</dd></div></dl>
+<dl class="outs"><div class="out"><dt>Gross revenue needed per year</dt><dd data-out="gross" data-fmt="money">-</dd></div><div class="out"><dt>Per month</dt><dd data-out="perMonth" data-fmt="money">-</dd></div><div class="out"><dt>Hours worked per year</dt><dd data-out="totalHours" data-fmt="int">-</dd></div><div class="out"><dt>Making hours per year</dt><dd data-out="makingHours" data-fmt="int">-</dd></div></dl></div>
+      <div class="result-actions">
+  
+  <div class="action-links"><button type="button" class="link-btn" data-copy-link>Copy link to these numbers</button><button type="button" class="link-btn" data-print>Print</button><button type="button" class="link-btn" data-reset>Reset</button></div>
+  <p class="toast" role="status" aria-live="polite" data-toast></p>
+</div>
+    </div>
+  </aside>
+</div>
+
+<article class="wrap prose-wrap"><div class="prose">
+
+<h2>Why your rate must be higher than you think</h2>
+<p>If you want to earn $20 an hour and you price items at "hours to make × $20", you will earn much less than $20 an hour. Three things eat the difference:</p>
+<ol>
+<li><strong>Unpaid hours.</strong> Photographing, listing, answering messages, packing and posting are work, but no single item pays for them. If 40% of your week is admin, every making hour has to pay for itself and most of another.</li>
+<li><strong>Tax.</strong> Self-employed income is taxed. Your rate must cover the tax so the money you keep matches your goal.</li>
+<li><strong>Business costs.</strong> The printer, the booth fee, the software subscription and the camera are paid from your prices too.</li>
+</ol>
+<h2>How the maths works</h2>
+<p>Gross needed = income ÷ (1 − tax rate) + expenses. Making hours = (52 − weeks off) × hours per week × share of time making. Your rate = gross needed ÷ making hours. Put that rate in any MakerMargin calculator as <em>your hourly rate</em>, and the labor line will pay you what you planned.</p>
+</div>
+<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">Frequently asked questions</h2>
+  <details><summary>What hourly rate should a crafter charge?</summary><div class="faq-a"><p>It depends on your income goal and how many hours you can actually spend making. Many part-time makers find they need $25–$40 per making hour to clear a modest income after tax, costs and admin time.</p></div></details>
+<details><summary>Should I charge minimum wage for handmade items?</summary><div class="faq-a"><p>Minimum wage is a floor, not a target. Remember that it applies to making time only; your admin hours also need paying, which this calculator accounts for.</p></div></details>
+<details><summary>Is this tax advice?</summary><div class="faq-a"><p>No. The tax rate is a rough planning number. Rates and rules depend on where you live; a local accountant or tax office can give you the right figure.</p></div></details>
+  </section>
+<p class="read-more"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5A1.5 1.5 0 0 1 5.5 3H11v17H5.5A1.5 1.5 0 0 1 4 18.5zM20 4.5A1.5 1.5 0 0 0 18.5 3H13v17h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg> Read the full guide: <a href="../../guides/maker-hourly-rate/">How to set your hourly rate as a maker</a></p>
+</article>
+<div class="wrap"><aside class="cta cta-band">
+  <div class="cta-icon"><svg class="icon icon-lg" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M4 9h16M4 15h16M10 3v18"/></svg></div>
+  <div class="cta-body"><h2 class="cta-title">Take your pricing offline</h2><p>Download the free MakerMargin Starter Workbook: the same pricing formulas as these calculators, for your whole product list. Works in Excel, Google Sheets, LibreOffice and Numbers.</p></div>
+  <a class="btn btn-primary" href="../../workbook/">Get the free workbook</a>
+</aside><section class="related"><h2>Related calculators</h2><div class="tool-cards tool-cards-sm"><a class="tool-card" href="../../tools/handmade-pricing-calculator/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4.5A1.5 1.5 0 0 1 4.5 3h6.4l9.6 9.6-7.9 7.9L3 10.9z"/><circle cx="7.5" cy="7.5" r="1.4"/></svg><span class="tool-card-name">Handmade Pricing Calculator</span><span class="tool-card-blurb">Materials, time and overhead in. Wholesale, retail and your real hourly pay out.</span></a><a class="tool-card" href="../../tools/crochet-pricing-calculator/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M5.5 8.5c4 0 9 3 11 10M8 5c3 2 7 6 8 13M18.5 8c-4 0-9 3-11 10"/></svg><span class="tool-card-name">Crochet & Knitting Pricing Calculator</span><span class="tool-card-blurb">Price by skeins or yardage, hours and notions. Built for makers who undercharge for time.</span></a><a class="tool-card" href="../../tools/craft-fair-break-even-calculator/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20 12 4l9 16z"/><path d="M12 4v16M9 20l3-6 3 6"/></svg><span class="tool-card-name">Craft Fair Break-Even Calculator</span><span class="tool-card-blurb">How many sales cover the booth, and how much stock to bring.</span></a></div></section></div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="../../"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+  <path d="M6 8.5A2.5 2.5 0 0 1 8.5 6h12.1c.66 0 1.3.26 1.77.73l11.9 11.9a2.5 2.5 0 0 1 0 3.54l-12.1 12.1a2.5 2.5 0 0 1-3.54 0L6.73 22.37A2.5 2.5 0 0 1 6 20.6z" fill="var(--accent)"/>
+  <path d="M9.5 10.2a.7.7 0 0 1 .7-.7h9.9l11.1 11.1-10.6 10.6L9.5 20.1z" fill="none" stroke="var(--paper)" stroke-width="1.3" stroke-dasharray="2.2 2" stroke-linejoin="round"/>
+  <circle cx="14.5" cy="14.5" r="2.4" fill="var(--paper)"/>
+</svg><span class="brand-name">Maker<span>Margin</span></span></a>
+      <p>Free, private pricing tools for people who make things by hand and sell them. No sign-up. Your numbers never leave your browser.</p>
+    </div>
+    <div><h2 class="footer-h">Calculators</h2><ul><li><a href="../../tools/handmade-pricing-calculator/">Pricing</a></li><li><a href="../../tools/etsy-fee-calculator/">Etsy fees</a></li><li><a href="../../tools/crochet-pricing-calculator/">Crochet</a></li><li><a href="../../tools/candle-cost-calculator/">Candles</a></li><li><a href="../../tools/resin-calculator/">Resin</a></li><li><a href="../../tools/3d-print-cost-calculator/">3D printing</a></li></ul></div>
+    <div><h2 class="footer-h">More tools</h2><ul><li><a href="../../tools/markup-margin-calculator/">Markup & margin</a></li><li><a href="../../tools/maker-hourly-rate-calculator/">Hourly rate</a></li><li><a href="../../tools/craft-fair-break-even-calculator/">Craft fairs</a></li><li><a href="../../my-products/">My products</a></li><li><a href="../../workbook/">Workbook</a></li></ul></div>
+    <div><h2 class="footer-h">MakerMargin</h2><ul><li><a href="../../guides/">Guides</a></li><li><a href="../../resources/">Seller resources</a></li><li><a href="../../about/">About</a></li><li><a href="../../contact/">Contact</a></li><li><a href="../../privacy/">Privacy</a></li><li><a href="../../terms/">Terms</a></li></ul></div>
+  </div>
+  <div class="wrap footer-base"><p>&copy; 2026 MakerMargin. Calculators give estimates; check fees with each platform before you rely on them.</p></div>
+</footer>
+<script type="module" src="../../assets/js/app.js?v=54742f36"></script>
+<script type="module" src="../../assets/js/tools.js?v=54742f36"></script>
+
+</body>
+</html>

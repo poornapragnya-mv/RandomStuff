@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Craft Fair Break-Even Calculator: Is the Booth Worth It? | MakerMargin</title>
+<meta name="description" content="Free craft fair calculator. See how many sales you need to cover the booth fee and costs, how much stock to bring, and expected profit per hour.">
+<link rel="canonical" href="https://poornapragnya-mv.github.io/RandomStuff/tools/craft-fair-break-even-calculator/">
+
+<meta name="theme-color" content="#FBF7F0">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MakerMargin">
+<meta property="og:title" content="Craft fair break-even calculator">
+<meta property="og:description" content="Free craft fair calculator. See how many sales you need to cover the booth fee and costs, how much stock to bring, and expected profit per hour.">
+<meta property="og:url" content="https://poornapragnya-mv.github.io/RandomStuff/tools/craft-fair-break-even-calculator/">
+<meta property="og:image" content="https://poornapragnya-mv.github.io/RandomStuff/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="manifest" href="../../site.webmanifest">
+<link rel="preload" href="../../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/site.css?v=54742f36">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Craft fair break-even calculator","url":"https://poornapragnya-mv.github.io/RandomStuff/tools/craft-fair-break-even-calculator/","description":"Free craft fair calculator. See how many sales you need to cover the booth fee and costs, how much stock to bring, and expected profit per hour.","applicationCategory":"BusinessApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"MakerMargin","url":"https://poornapragnya-mv.github.io/RandomStuff/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://poornapragnya-mv.github.io/RandomStuff/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://poornapragnya-mv.github.io/RandomStuff/tools/"},{"@type":"ListItem","position":3,"name":"Craft fairs","item":"https://poornapragnya-mv.github.io/RandomStuff/tools/craft-fair-break-even-calculator/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much should a craft fair booth cost?","acceptedAnswer":{"@type":"Answer","text":"Small local fairs often cost $25–$100; large juried shows can cost several hundred dollars or more. What matters is the booth fee compared with the sales you can realistically make there."}},{"@type":"Question","name":"How much inventory should I bring to a craft fair?","acceptedAnswer":{"@type":"Answer","text":"A common rule is enough stock for 1.5–2× your break-even sales, or roughly 10–15 times the booth fee in retail value. Bring more of your best sellers."}},{"@type":"Question","name":"Should I include my labor in the cost per item?","acceptedAnswer":{"@type":"Answer","text":"Not here. Leave it out so the expected profit shows what the day pays you in total, then divide by hours to compare it with your hourly rate."}}]}</script>
+
+</head>
+<body class="tool">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../../" aria-label="MakerMargin home"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+  <path d="M6 8.5A2.5 2.5 0 0 1 8.5 6h12.1c.66 0 1.3.26 1.77.73l11.9 11.9a2.5 2.5 0 0 1 0 3.54l-12.1 12.1a2.5 2.5 0 0 1-3.54 0L6.73 22.37A2.5 2.5 0 0 1 6 20.6z" fill="var(--accent)"/>
+  <path d="M9.5 10.2a.7.7 0 0 1 .7-.7h9.9l11.1 11.1-10.6 10.6L9.5 20.1z" fill="none" stroke="var(--paper)" stroke-width="1.3" stroke-dasharray="2.2 2" stroke-linejoin="round"/>
+  <circle cx="14.5" cy="14.5" r="2.4" fill="var(--paper)"/>
+</svg><span class="brand-name">Maker<span>Margin</span></span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="sr-only">Menu</span><span class="bars" aria-hidden="true"></span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul><li><a href="../../tools/" aria-current="page">Calculators</a></li><li><a href="../../guides/">Guides</a></li><li><a href="../../workbook/">Workbook</a></li><li><a href="../../my-products/">My products</a></li></ul>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../../tools/">Calculators</a></li><li aria-current="page">Craft fairs</li></ol></nav>
+<a class="mobile-sum" href="#res-h" data-mobile-sum><span class="mobile-sum-k">Sales to break even</span><span class="mobile-sum-v" data-out="units" data-fmt="int">-</span><span class="mobile-sum-go">Details ↓</span></a>
+<section class="tool-hero wrap">
+  <p class="eyebrow"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20 12 4l9 16z"/><path d="M12 4v16M9 20l3-6 3 6"/></svg> Free calculator · Updated December 2026</p>
+  <h1>Craft fair break-even calculator</h1>
+  <p class="lede">Before you pay for a booth, find out how many sales cover it, how much stock to bring, and what the day is likely to pay per hour.</p>
+</section>
+<div class="wrap tool-grid">
+  <form class="calc" data-tool="fair" novalidate aria-label="Craft fair break-even calculator inputs">
+    <div class="field field-currency"><label for="f-currency-151">Currency</label>
+<select id="f-currency-151" name="currency"><option value="USD" selected>US dollar ($)</option><option value="GBP">British pound (£)</option><option value="EUR">Euro (€)</option><option value="CAD">Canadian dollar (CA$)</option><option value="AUD">Australian dollar (A$)</option><option value="NZD">New Zealand dollar (NZ$)</option><option value="INR">Indian rupee (₹)</option><option value="ZAR">South African rand (R)</option><option value="SGD">Singapore dollar (S$)</option><option value="JPY">Japanese yen (¥)</option><option value="PHP">Philippine peso (₱)</option><option value="MXN">Mexican peso (MX$)</option><option value="BRL">Brazilian real (R$)</option></select></div>
+<fieldset class="group"><legend>Event costs</legend><div class="fields">
+<div class="field"><label for="f-booth-152">Booth or table fee</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-booth-152" name="booth" value="85" inputmode="decimal" step="1" min="0"></div></div>
+<div class="field"><label for="f-travel-153">Travel & parking</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-travel-153" name="travel" value="20" inputmode="decimal" step="1" min="0"></div></div>
+<div class="field"><label for="f-other-154">Other costs</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-other-154" name="other" value="25" inputmode="decimal" step="1" min="0" aria-describedby="f-other-154-h"></div><p class="help" id="f-other-154-h">Food, display items, signage, card reader, share of tent or table.</p></div>
+</div></fieldset>
+<fieldset class="group"><legend>Sales</legend><div class="fields">
+<div class="field"><label for="f-avgPrice-155">Average sale price</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-avgPrice-155" name="avgPrice" value="22" inputmode="decimal" step="0.5" min="0" aria-describedby="f-avgPrice-155-h"></div><p class="help" id="f-avgPrice-155-h">Average per item sold, across your range.</p></div>
+<div class="field"><label for="f-avgCost-156">Average cost per item</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-avgCost-156" name="avgCost" value="7" inputmode="decimal" step="0.5" min="0" aria-describedby="f-avgCost-156-h"></div><p class="help" id="f-avgCost-156-h">Materials and packaging. Leave labor out here: the profit line shows what pays your time.</p></div>
+<div class="field"><label for="f-cardSharePct-157">Sales paid by card</label>
+<div class="input has-suf"><input type="number" id="f-cardSharePct-157" name="cardSharePct" value="80" inputmode="decimal" step="5" min="0" max="100"><span class="affix affix-end">%</span></div></div>
+<div class="field"><label for="f-cardPct-158">Card reader fee</label>
+<div class="input has-suf"><input type="number" id="f-cardPct-158" name="cardPct" value="2.6" inputmode="decimal" step="0.1" min="0"><span class="affix affix-end">%</span></div></div>
+<div class="field"><label for="f-cardFixed-159">Card fixed fee</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-cardFixed-159" name="cardFixed" value="0.15" inputmode="decimal" step="0.01" min="0"></div></div>
+<div class="field"><label for="f-expectedUnits-160">Items you expect to sell</label>
+<div class="input"><input type="number" id="f-expectedUnits-160" name="expectedUnits" value="25" inputmode="decimal" step="1" min="0"></div></div>
+<div class="field"><label for="f-hours-161">Total hours (setup, event, packdown, travel)</label>
+<div class="input has-suf"><input type="number" id="f-hours-161" name="hours" value="10" inputmode="decimal" step="0.5" min="0"><span class="affix affix-end">hours</span></div></div>
+</div></fieldset>
+  </form>
+  <aside class="results" aria-labelledby="res-h">
+    <div class="receipt">
+      <h2 id="res-h" class="receipt-title">Break-even</h2>
+      <div class="warn" data-warn hidden></div>
+      <div aria-live="polite"><dl class="headline"><div class="out out-big"><dt>Sales to break even</dt><dd data-out="units" data-fmt="int">-</dd></div><div class="out out-big"><dt>Expected profit</dt><dd data-out="expectedProfit" data-fmt="money">-</dd></div></dl>
+<dl class="outs"><div class="out"><dt>Event costs</dt><dd data-out="fixed" data-fmt="money">-</dd></div><div class="out"><dt>Profit per item sold<span class="out-help">Price minus cost and card fees.</span></dt><dd data-out="contribution" data-fmt="money">-</dd></div><div class="out"><dt>Revenue at break-even</dt><dd data-out="revenueAtBreakEven" data-fmt="money">-</dd></div><div class="out"><dt>Expected profit per hour</dt><dd data-out="expectedHourly" data-fmt="money">-</dd></div><div class="out"><dt>Suggested minimum stock<span class="out-help">1.5 × break-even, so you can sell past it.</span></dt><dd data-out="stock" data-fmt="int">-</dd></div></dl></div>
+      <div class="result-actions">
+  
+  <div class="action-links"><button type="button" class="link-btn" data-copy-link>Copy link to these numbers</button><button type="button" class="link-btn" data-print>Print</button><button type="button" class="link-btn" data-reset>Reset</button></div>
+  <p class="toast" role="status" aria-live="polite" data-toast></p>
+</div>
+    </div>
+  </aside>
+</div>
+
+<article class="wrap prose-wrap"><div class="prose">
+
+<h2>How to decide if a craft fair is worth it</h2>
+<p>A booth fee is a fixed cost: you pay it whether you sell one item or a hundred. Each sale pays it back by your <strong>profit per item</strong>, the sale price minus materials and card fees. Divide the event costs by profit per item and you get the number of sales you need before the day starts paying you.</p>
+<p>Then compare that number with what you can realistically sell. Ask the organiser about past footfall, check whether previous vendors returned, and be honest about your own sales history. If break-even needs 40 sales and your best day was 25, the fair is a marketing expense, not a sales day. That can still be worth it, but decide on purpose.</p>
+<h2>Bring the right amount of stock</h2>
+<p>Running out is costly, and so is hauling half your stock home. As a rule of thumb, bring at least 1.5× your break-even quantity, weighted towards your best sellers and your lower-priced impulse items.</p>
+<h2>Raise the average sale</h2>
+<p>The quickest way to improve every line on this page is a higher average sale: bundles ("3 for $50"), a small add-on at the till, and a few premium pieces to anchor your prices.</p>
+</div>
+<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">Frequently asked questions</h2>
+  <details><summary>How much should a craft fair booth cost?</summary><div class="faq-a"><p>Small local fairs often cost $25–$100; large juried shows can cost several hundred dollars or more. What matters is the booth fee compared with the sales you can realistically make there.</p></div></details>
+<details><summary>How much inventory should I bring to a craft fair?</summary><div class="faq-a"><p>A common rule is enough stock for 1.5–2× your break-even sales, or roughly 10–15 times the booth fee in retail value. Bring more of your best sellers.</p></div></details>
+<details><summary>Should I include my labor in the cost per item?</summary><div class="faq-a"><p>Not here. Leave it out so the expected profit shows what the day pays you in total, then divide by hours to compare it with your hourly rate.</p></div></details>
+  </section>
+<p class="read-more"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5A1.5 1.5 0 0 1 5.5 3H11v17H5.5A1.5 1.5 0 0 1 4 18.5zM20 4.5A1.5 1.5 0 0 0 18.5 3H13v17h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg> Read the full guide: <a href="../../guides/craft-fair-pricing/">Craft fair pricing and planning guide</a></p>
+</article>
+<div class="wrap"><aside class="cta cta-band">
+  <div class="cta-icon"><svg class="icon icon-lg" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M4 9h16M4 15h16M10 3v18"/></svg></div>
+  <div class="cta-body"><h2 class="cta-title">Take your pricing offline</h2><p>Download the free MakerMargin Starter Workbook: the same pricing formulas as these calculators, for your whole product list. Works in Excel, Google Sheets, LibreOffice and Numbers.</p></div>
+  <a class="btn btn-primary" href="../../workbook/">Get the free workbook</a>
+</aside><section class="related"><h2>Related calculators</h2><div class="tool-cards tool-cards-sm"><a class="tool-card" href="../../tools/handmade-pricing-calculator/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4.5A1.5 1.5 0 0 1 4.5 3h6.4l9.6 9.6-7.9 7.9L3 10.9z"/><circle cx="7.5" cy="7.5" r="1.4"/></svg><span class="tool-card-name">Handmade Pricing Calculator</span><span class="tool-card-blurb">Materials, time and overhead in. Wholesale, retail and your real hourly pay out.</span></a><a class="tool-card" href="../../tools/maker-hourly-rate-calculator/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg><span class="tool-card-name">Maker Hourly Rate Calculator</span><span class="tool-card-blurb">Work backwards from the income you want to the hourly rate you must charge.</span></a><a class="tool-card" href="../../tools/candle-cost-calculator/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10h10v10a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1z"/><path d="M12 10V7.5"/><path d="M12 2.8c1.4 1.4 1.9 2.4 1.9 3.2a1.9 1.9 0 0 1-3.8 0c0-.8.5-1.8 1.9-3.2z"/></svg><span class="tool-card-name">Candle Cost & Pricing Calculator</span><span class="tool-card-blurb">Wax and fragrance per jar, batch shopping list, cost per candle and a profitable price.</span></a></div></section></div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="../../"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+  <path d="M6 8.5A2.5 2.5 0 0 1 8.5 6h12.1c.66 0 1.3.26 1.77.73l11.9 11.9a2.5 2.5 0 0 1 0 3.54l-12.1 12.1a2.5 2.5 0 0 1-3.54 0L6.73 22.37A2.5 2.5 0 0 1 6 20.6z" fill="var(--accent)"/>
+  <path d="M9.5 10.2a.7.7 0 0 1 .7-.7h9.9l11.1 11.1-10.6 10.6L9.5 20.1z" fill="none" stroke="var(--paper)" stroke-width="1.3" stroke-dasharray="2.2 2" stroke-linejoin="round"/>
+  <circle cx="14.5" cy="14.5" r="2.4" fill="var(--paper)"/>
+</svg><span class="brand-name">Maker<span>Margin</span></span></a>
+      <p>Free, private pricing tools for people who make things by hand and sell them. No sign-up. Your numbers never leave your browser.</p>
+    </div>
+    <div><h2 class="footer-h">Calculators</h2><ul><li><a href="../../tools/handmade-pricing-calculator/">Pricing</a></li><li><a href="../../tools/etsy-fee-calculator/">Etsy fees</a></li><li><a href="../../tools/crochet-pricing-calculator/">Crochet</a></li><li><a href="../../tools/candle-cost-calculator/">Candles</a></li><li><a href="../../tools/resin-calculator/">Resin</a></li><li><a href="../../tools/3d-print-cost-calculator/">3D printing</a></li></ul></div>
+    <div><h2 class="footer-h">More tools</h2><ul><li><a href="../../tools/markup-margin-calculator/">Markup & margin</a></li><li><a href="../../tools/maker-hourly-rate-calculator/">Hourly rate</a></li><li><a href="../../tools/craft-fair-break-even-calculator/">Craft fairs</a></li><li><a href="../../my-products/">My products</a></li><li><a href="../../workbook/">Workbook</a></li></ul></div>
+    <div><h2 class="footer-h">MakerMargin</h2><ul><li><a href="../../guides/">Guides</a></li><li><a href="../../resources/">Seller resources</a></li><li><a href="../../about/">About</a></li><li><a href="../../contact/">Contact</a></li><li><a href="../../privacy/">Privacy</a></li><li><a href="../../terms/">Terms</a></li></ul></div>
+  </div>
+  <div class="wrap footer-base"><p>&copy; 2026 MakerMargin. Calculators give estimates; check fees with each platform before you rely on them.</p></div>
+</footer>
+<script type="module" src="../../assets/js/app.js?v=54742f36"></script>
+<script type="module" src="../../assets/js/tools.js?v=54742f36"></script>
+
+</body>
+</html>
