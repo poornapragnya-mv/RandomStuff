@@ -23,7 +23,7 @@
 <link rel="manifest" href="../../site.webmanifest">
 <link rel="preload" href="../../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/css/site.css?v=3b44829f">
+<link rel="stylesheet" href="../../assets/css/site.css?v=ae0f1392">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Handmade pricing calculator","url":"https://poornapragnya-mv.github.io/RandomStuff/tools/handmade-pricing-calculator/","description":"Free handmade pricing calculator. Add materials, time and overhead to get wholesale and retail prices, Etsy fees, profit and your real hourly pay.","applicationCategory":"BusinessApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"MakerMargin","url":"https://poornapragnya-mv.github.io/RandomStuff/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://poornapragnya-mv.github.io/RandomStuff/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://poornapragnya-mv.github.io/RandomStuff/tools/"},{"@type":"ListItem","position":3,"name":"Pricing","item":"https://poornapragnya-mv.github.io/RandomStuff/tools/handmade-pricing-calculator/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the standard formula for pricing handmade items?","acceptedAnswer":{"@type":"Answer","text":"A common starting point is (materials + labor + overhead) × 2 for the wholesale price, then wholesale × 2 for the retail price. It is a starting point, not a rule: check that the result fits your market and still leaves a profit after platform fees."}},{"@type":"Question","name":"What hourly rate should I charge for handmade work?","acceptedAnswer":{"@type":"Answer","text":"At least what you would accept for a job of similar skill, and more if you want this to become income rather than a hobby that pays for itself. Use the maker hourly rate calculator to work backwards from the yearly income you want."}},{"@type":"Question","name":"Should overhead be a percentage or a fixed amount?","acceptedAnswer":{"@type":"Answer","text":"A percentage is simpler and scales with how much you make. If you know your monthly fixed costs, divide them by the items you make per month and enter that amount as a material line instead, with overhead set to 0%."}},{"@type":"Question","name":"My retail price looks too high. What should I do?","acceptedAnswer":{"@type":"Answer","text":"Compare it with similar items that actually sell. If the market will not pay it, look for ways to make the item faster, buy materials in bulk, or design a simpler version. Cutting your hourly rate to zero hides the problem; it does not solve it."}}]}</script>
@@ -54,12 +54,12 @@
 </section>
 <div class="wrap tool-grid">
   <form class="calc" data-tool="pricing" novalidate aria-label="Handmade pricing calculator inputs">
-    <div class="field field-currency"><label for="f-currency-1">Currency</label>
-<select id="f-currency-1" name="currency"><option value="USD" selected>US dollar ($)</option><option value="GBP">British pound (£)</option><option value="EUR">Euro (€)</option><option value="CAD">Canadian dollar (CA$)</option><option value="AUD">Australian dollar (A$)</option><option value="NZD">New Zealand dollar (NZ$)</option><option value="INR">Indian rupee (₹)</option><option value="ZAR">South African rand (R)</option><option value="SGD">Singapore dollar (S$)</option><option value="JPY">Japanese yen (¥)</option><option value="PHP">Philippine peso (₱)</option><option value="MXN">Mexican peso (MX$)</option><option value="BRL">Brazilian real (R$)</option></select></div>
+    <div class="field field-currency"><label for="f-currency-35">Currency</label>
+<select id="f-currency-35" name="currency"><option value="USD" selected>US dollar ($)</option><option value="GBP">British pound (£)</option><option value="EUR">Euro (€)</option><option value="CAD">Canadian dollar (CA$)</option><option value="AUD">Australian dollar (A$)</option><option value="NZD">New Zealand dollar (NZ$)</option><option value="INR">Indian rupee (₹)</option><option value="ZAR">South African rand (R)</option><option value="SGD">Singapore dollar (S$)</option><option value="JPY">Japanese yen (¥)</option><option value="PHP">Philippine peso (₱)</option><option value="MXN">Mexican peso (MX$)</option><option value="BRL">Brazilian real (R$)</option></select></div>
 <fieldset class="group group-rows"><legend>Materials for one item</legend><div class="fields"><div class="rows" data-rows="materials" data-default='[{&quot;name&quot;:&quot;Main material&quot;,&quot;cost&quot;:4.5,&quot;qty&quot;:1},{&quot;name&quot;:&quot;Findings / notions&quot;,&quot;cost&quot;:0.35,&quot;qty&quot;:4},{&quot;name&quot;:&quot;Label&quot;,&quot;cost&quot;:0.12,&quot;qty&quot;:1}]'>
   <div class="rows-head" aria-hidden="true"><span>Material</span><span>Cost per unit</span><span>Units used</span><span></span></div>
   <div class="rows-body"></div>
-  <div class="rows-foot"><button type="button" class="btn btn-ghost btn-sm" data-add-row>+ Add material</button><span class="rows-total">Materials: <strong data-out="materials" data-fmt="money">-</strong></span></div>
+  <div class="rows-foot"><button type="button" class="btn btn-ghost btn-sm" data-add-row>+ Add material</button><span class="rows-total">List total: <strong data-out="rowsTotal" data-fmt="money">-</strong></span></div>
   <template><div class="row">
     <input type="text" data-k="name" aria-label="Material name" placeholder="Material">
     <div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" inputmode="decimal" step="any" min="0" data-k="cost" aria-label="Cost per unit"></div>
@@ -68,30 +68,30 @@
   </div></template>
 </div></div></fieldset>
 <fieldset class="group"><legend>Your time & overhead</legend><div class="fields">
-<div class="field"><label for="f-hours-2">Time to make one item</label>
-<div class="input has-suf"><input type="number" id="f-hours-2" name="hours" value="0.75" inputmode="decimal" step="0.05" min="0" aria-describedby="f-hours-2-h"><span class="affix affix-end">hours</span></div><p class="help" id="f-hours-2-h">1.5 = one hour thirty minutes. Include prep, finishing, photos and packing.</p></div>
-<div class="field"><label for="f-rate-3">Your hourly rate</label>
-<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-rate-3" name="rate" value="20" inputmode="decimal" step="0.5" min="0" aria-describedby="f-rate-3-h"></div><p class="help" id="f-rate-3-h">Not sure? Use the <a href="../../tools/maker-hourly-rate-calculator/">hourly rate calculator</a>.</p></div>
-<div class="field"><label for="f-overheadPct-4">Overhead</label>
-<div class="input has-suf"><input type="number" id="f-overheadPct-4" name="overheadPct" value="10" inputmode="decimal" step="1" min="0" aria-describedby="f-overheadPct-4-h"><span class="affix affix-end">%</span></div><p class="help" id="f-overheadPct-4-h">Tools, electricity, rent, software, photography. Added on top of materials and labor.</p></div>
-<div class="field"><label for="f-packaging-5">Packaging per item</label>
-<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-packaging-5" name="packaging" value="1" inputmode="decimal" step="0.05" min="0" aria-describedby="f-packaging-5-h"></div><p class="help" id="f-packaging-5-h">Box, tissue, tags, thank-you card.</p></div>
+<div class="field"><label for="f-hours-36">Time to make one item</label>
+<div class="input has-suf"><input type="number" id="f-hours-36" name="hours" value="0.75" inputmode="decimal" step="0.05" min="0" aria-describedby="f-hours-36-h"><span class="affix affix-end">hours</span></div><p class="help" id="f-hours-36-h">1.5 = one hour thirty minutes. Include prep, finishing, photos and packing.</p></div>
+<div class="field"><label for="f-rate-37">Your hourly rate</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-rate-37" name="rate" value="20" inputmode="decimal" step="0.5" min="0" aria-describedby="f-rate-37-h"></div><p class="help" id="f-rate-37-h">Not sure? Use the <a href="../../tools/maker-hourly-rate-calculator/">hourly rate calculator</a>.</p></div>
+<div class="field"><label for="f-overheadPct-38">Overhead</label>
+<div class="input has-suf"><input type="number" id="f-overheadPct-38" name="overheadPct" value="10" inputmode="decimal" step="1" min="0" aria-describedby="f-overheadPct-38-h"><span class="affix affix-end">%</span></div><p class="help" id="f-overheadPct-38-h">Tools, electricity, rent, software, photography. Added on top of materials and labor.</p></div>
+<div class="field"><label for="f-packaging-39">Packaging per item</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-packaging-39" name="packaging" value="1" inputmode="decimal" step="0.05" min="0" aria-describedby="f-packaging-39-h"></div><p class="help" id="f-packaging-39-h">Box, tissue, tags, thank-you card.</p></div>
 </div></fieldset><fieldset class="group"><legend>How you sell & price</legend><div class="fields">
-<div class="field field-wide"><label for="f-channel-6">Where it sells</label>
-<select id="f-channel-6" name="channel" aria-describedby="f-channel-6-h"><option value="etsyUS" selected>Etsy (US seller): 9.5% + $0.45</option><option value="etsyUK">Etsy (UK seller): 10.98% + £0.36</option><option value="etsyEU">Etsy (Germany / NL seller): 10.5% + €0.48</option><option value="shopify">Own website (Shopify Payments): 2.9% + $0.30</option><option value="inPerson">In person, card reader: 2.6% + $0.15</option><option value="none">No fees (wholesale, cash)</option><option value="custom">Custom fee…</option></select><p class="help" id="f-channel-6-h">Approximate per-sale fees, excluding Offsite Ads. Need detail? Use the <a href="../../tools/etsy-fee-calculator/">Etsy fee calculator</a>.</p></div>
-<div class="field" data-show-when="channel=custom"><label for="f-feePct-7">Custom fee</label>
-<div class="input has-suf"><input type="number" id="f-feePct-7" name="feePct" value="5" inputmode="decimal" step="any" min="0"><span class="affix affix-end">%</span></div></div>
-<div class="field" data-show-when="channel=custom"><label for="f-feeFixed-8">Custom fixed fee</label>
-<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-feeFixed-8" name="feeFixed" value="0.3" inputmode="decimal" step="any" min="0"></div></div>
-<fieldset class="field field-wide seg-field"><legend>Pricing method</legend><div class="segmented" role="radiogroup"><input type="radio" id="f-methodmultiplier-10" name="method" value="multiplier" checked><label for="f-methodmultiplier-10">Cost × multiplier</label><input type="radio" id="f-methodmargin-11" name="method" value="margin"><label for="f-methodmargin-11">Target profit margin</label></div></fieldset>
-<div class="field" data-show-when="method=multiplier"><label for="f-wholesaleX-12">Wholesale multiplier</label>
-<div class="input has-pre"><span class="affix">×</span><input type="number" id="f-wholesaleX-12" name="wholesaleX" value="2" inputmode="decimal" step="0.1" min="0" aria-describedby="f-wholesaleX-12-h"></div><p class="help" id="f-wholesaleX-12-h">Wholesale = total cost × this. 2 is the common rule.</p></div>
-<div class="field"><label for="f-retailX-13">Retail multiplier</label>
-<div class="input has-pre"><span class="affix">×</span><input type="number" id="f-retailX-13" name="retailX" value="2" inputmode="decimal" step="0.1" min="0" aria-describedby="f-retailX-13-h"></div><p class="help" id="f-retailX-13-h">Retail = wholesale × this. Shops expect about 2.</p></div>
-<div class="field" data-show-when="method=margin"><label for="f-marginPct-14">Profit margin after fees</label>
-<div class="input has-suf"><input type="number" id="f-marginPct-14" name="marginPct" value="40" inputmode="decimal" step="1" min="0" max="90" aria-describedby="f-marginPct-14-h"><span class="affix affix-end">%</span></div><p class="help" id="f-marginPct-14-h">Share of the retail price you keep as profit, after costs and fees.</p></div>
-<div class="field"><label for="f-rounding-15">Round prices</label>
-<select id="f-rounding-15" name="rounding"><option value="none">No rounding</option><option value="99" selected>Up to .99</option><option value="95">Up to .95</option><option value="whole">Up to a whole number</option><option value="5">Up to the next 5</option></select></div>
+<div class="field field-wide"><label for="f-channel-40">Where it sells</label>
+<select id="f-channel-40" name="channel" aria-describedby="f-channel-40-h"><option value="etsyUS" selected>Etsy (US seller): 9.5% + $0.45</option><option value="etsyUK">Etsy (UK seller): 10.98% + £0.36</option><option value="etsyEU">Etsy (Germany / NL seller): 10.5% + €0.48</option><option value="shopify">Own website (Shopify Payments): 2.9% + $0.30</option><option value="inPerson">In person, card reader: 2.6% + $0.15</option><option value="none">No fees (wholesale, cash)</option><option value="custom">Custom fee…</option></select><p class="help" id="f-channel-40-h">Approximate per-sale fees, excluding Offsite Ads. Need detail? Use the <a href="../../tools/etsy-fee-calculator/">Etsy fee calculator</a>.</p></div>
+<div class="field" data-show-when="channel=custom"><label for="f-feePct-41">Custom fee</label>
+<div class="input has-suf"><input type="number" id="f-feePct-41" name="feePct" value="5" inputmode="decimal" step="any" min="0"><span class="affix affix-end">%</span></div></div>
+<div class="field" data-show-when="channel=custom"><label for="f-feeFixed-42">Custom fixed fee</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-feeFixed-42" name="feeFixed" value="0.3" inputmode="decimal" step="any" min="0"></div></div>
+<fieldset class="field field-wide seg-field"><legend>Pricing method</legend><div class="segmented" role="radiogroup"><input type="radio" id="f-methodmultiplier-44" name="method" value="multiplier" checked><label for="f-methodmultiplier-44">Cost × multiplier</label><input type="radio" id="f-methodmargin-45" name="method" value="margin"><label for="f-methodmargin-45">Target profit margin</label></div></fieldset>
+<div class="field" data-show-when="method=multiplier"><label for="f-wholesaleX-46">Wholesale multiplier</label>
+<div class="input has-pre"><span class="affix">×</span><input type="number" id="f-wholesaleX-46" name="wholesaleX" value="2" inputmode="decimal" step="0.1" min="0" aria-describedby="f-wholesaleX-46-h"></div><p class="help" id="f-wholesaleX-46-h">Wholesale = total cost × this. 2 is the common rule.</p></div>
+<div class="field"><label for="f-retailX-47">Retail multiplier</label>
+<div class="input has-pre"><span class="affix">×</span><input type="number" id="f-retailX-47" name="retailX" value="2" inputmode="decimal" step="0.1" min="0" aria-describedby="f-retailX-47-h"></div><p class="help" id="f-retailX-47-h">Retail = wholesale × this. Shops expect about 2.</p></div>
+<div class="field" data-show-when="method=margin"><label for="f-marginPct-48">Profit margin after fees</label>
+<div class="input has-suf"><input type="number" id="f-marginPct-48" name="marginPct" value="40" inputmode="decimal" step="1" min="0" max="90" aria-describedby="f-marginPct-48-h"><span class="affix affix-end">%</span></div><p class="help" id="f-marginPct-48-h">Share of the retail price you keep as profit, after costs and fees.</p></div>
+<div class="field"><label for="f-rounding-49">Round prices</label>
+<select id="f-rounding-49" name="rounding"><option value="none">No rounding</option><option value="99" selected>Up to .99</option><option value="95">Up to .95</option><option value="whole">Up to a whole number</option><option value="5">Up to the next 5</option></select></div>
 </div></fieldset>
   </form>
   <aside class="results" aria-labelledby="res-h">
@@ -122,6 +122,7 @@
   <div class="save-row"><label class="sr-only" for="save-name">Product name</label><input type="text" id="save-name" data-save-name placeholder="Product name, e.g. Lavender jar 8oz" maxlength="80"><button type="button" class="btn btn-primary btn-sm" data-save>Save</button></div>
   <div class="action-links"><button type="button" class="link-btn" data-copy-link>Copy link to these numbers</button><button type="button" class="link-btn" data-print>Print</button><button type="button" class="link-btn" data-reset>Reset</button></div>
   <p class="toast" role="status" aria-live="polite" data-toast></p>
+  <p class="save-hint" data-save-hint hidden>Pricing your whole range? <a href="../../workbook/">Get the free spreadsheet workbook →</a></p>
 </div>
     </div>
   </aside>
@@ -171,14 +172,14 @@
 </svg><span class="brand-name">Maker<span>Margin</span></span></a>
       <p>Free, private pricing tools for people who make things by hand and sell them. No sign-up. Your numbers never leave your browser.</p>
     </div>
-    <div><h2 class="footer-h">Calculators</h2><ul><li><a href="../../tools/handmade-pricing-calculator/">Pricing</a></li><li><a href="../../tools/etsy-fee-calculator/">Etsy fees</a></li><li><a href="../../tools/crochet-pricing-calculator/">Crochet</a></li><li><a href="../../tools/candle-cost-calculator/">Candles</a></li><li><a href="../../tools/resin-calculator/">Resin</a></li><li><a href="../../tools/3d-print-cost-calculator/">3D printing</a></li></ul></div>
-    <div><h2 class="footer-h">More tools</h2><ul><li><a href="../../tools/markup-margin-calculator/">Markup & margin</a></li><li><a href="../../tools/maker-hourly-rate-calculator/">Hourly rate</a></li><li><a href="../../tools/craft-fair-break-even-calculator/">Craft fairs</a></li><li><a href="../../my-products/">My products</a></li><li><a href="../../workbook/">Workbook</a></li></ul></div>
+    <div><h2 class="footer-h">Calculators</h2><ul><li><a href="../../tools/handmade-pricing-calculator/">Pricing</a></li><li><a href="../../tools/etsy-fee-calculator/">Etsy fees</a></li><li><a href="../../tools/crochet-pricing-calculator/">Crochet</a></li><li><a href="../../tools/candle-cost-calculator/">Candles</a></li><li><a href="../../tools/resin-calculator/">Resin</a></li><li><a href="../../tools/jewelry-pricing-calculator/">Jewelry</a></li></ul></div>
+    <div><h2 class="footer-h">More tools</h2><ul><li><a href="../../tools/soap-cost-calculator/">Soap</a></li><li><a href="../../tools/3d-print-cost-calculator/">3D printing</a></li><li><a href="../../tools/markup-margin-calculator/">Markup & margin</a></li><li><a href="../../tools/maker-hourly-rate-calculator/">Hourly rate</a></li><li><a href="../../tools/craft-fair-break-even-calculator/">Craft fairs</a></li><li><a href="../../my-products/">My products</a></li><li><a href="../../workbook/">Workbook</a></li></ul></div>
     <div><h2 class="footer-h">MakerMargin</h2><ul><li><a href="../../guides/">Guides</a></li><li><a href="../../resources/">Seller resources</a></li><li><a href="../../about/">About</a></li><li><a href="../../contact/">Contact</a></li><li><a href="../../privacy/">Privacy</a></li><li><a href="../../terms/">Terms</a></li></ul></div>
   </div>
   <div class="wrap footer-base"><p>&copy; 2026 MakerMargin. Calculators give estimates; check fees with each platform before you rely on them.</p></div>
 </footer>
-<script type="module" src="../../assets/js/app.js?v=3b44829f"></script>
-<script type="module" src="../../assets/js/tools.js?v=3b44829f"></script>
+<script type="module" src="../../assets/js/app.js?v=ae0f1392"></script>
+<script type="module" src="../../assets/js/tools.js?v=ae0f1392"></script>
 
 </body>
 </html>

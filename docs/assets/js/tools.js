@@ -113,6 +113,25 @@ const TOOLS = {
       };
     },
   },
+  jewelry: {
+    label: 'Jewelry',
+    compute(s) {
+      const metal = C.round2((+s.metalGrams || 0) * (+s.metalPrice || 0));
+      const other = C.sumMaterials(s.materials);
+      const p = priced(s, metal + other);
+      return { ...p, out: { ...p.out, metal, otherMaterials: C.round2(other) } };
+    },
+  },
+  soap: {
+    label: 'Soap',
+    compute(s) {
+      const bars = Math.max(1, Math.round(+s.bars || 1));
+      const batch = C.sumMaterials(s.materials);
+      const per = batch / bars;
+      const p = priced(s, per + (+s.perBar || 0), { hours: (+s.hours || 0) / bars });
+      return { ...p, out: { ...p.out, batch: C.round2(batch), perBarIngredients: C.round2(per) } };
+    },
+  },
   print3d: {
     label: '3D printing',
     compute(s) {
@@ -318,7 +337,7 @@ function initForm(form) {
     showWhen(form, s);
     def.ui?.(s, form);
     const res = def.compute(s);
-    render(scope, { ...res.out });
+    render(scope, { ...(Array.isArray(s.materials) ? { rowsTotal: C.round2(C.sumMaterials(s.materials)) } : {}), ...res.out });
     if (!isQuick) {
       const w = document.querySelector('[data-warn]');
       if (w) { w.textContent = res.warn || ''; w.hidden = !res.warn; }
@@ -382,6 +401,8 @@ function initForm(form) {
         saveProduct({ name: nm, tool: def.label || name, currency: activeCurrency(), url: `${location.pathname}?${p}`, ...res.save });
         input.value = '';
         toast(results, `Saved "${nm}" to My products.`);
+        const hint = results.querySelector('[data-save-hint]');
+        if (hint) hint.hidden = false;
       }
     });
   }

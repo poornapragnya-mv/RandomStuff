@@ -23,7 +23,7 @@
 <link rel="manifest" href="../../site.webmanifest">
 <link rel="preload" href="../../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/css/site.css?v=3b44829f">
+<link rel="stylesheet" href="../../assets/css/site.css?v=ae0f1392">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Craft fair break-even calculator","url":"https://poornapragnya-mv.github.io/RandomStuff/tools/craft-fair-break-even-calculator/","description":"Free craft fair calculator. See how many sales you need to cover the booth fee and costs, how much stock to bring, and expected profit per hour.","applicationCategory":"BusinessApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"MakerMargin","url":"https://poornapragnya-mv.github.io/RandomStuff/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://poornapragnya-mv.github.io/RandomStuff/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://poornapragnya-mv.github.io/RandomStuff/tools/"},{"@type":"ListItem","position":3,"name":"Craft fairs","item":"https://poornapragnya-mv.github.io/RandomStuff/tools/craft-fair-break-even-calculator/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much should a craft fair booth cost?","acceptedAnswer":{"@type":"Answer","text":"Small local fairs often cost $25–$100; large juried shows can cost several hundred dollars or more. What matters is the booth fee compared with the sales you can realistically make there."}},{"@type":"Question","name":"How much inventory should I bring to a craft fair?","acceptedAnswer":{"@type":"Answer","text":"A common rule is enough stock for 1.5–2× your break-even sales, or roughly 10–15 times the booth fee in retail value. Bring more of your best sellers."}},{"@type":"Question","name":"Should I include my labor in the cost per item?","acceptedAnswer":{"@type":"Answer","text":"Not here. Leave it out so the expected profit shows what the day pays you in total, then divide by hours to compare it with your hourly rate."}}]}</script>
@@ -54,31 +54,31 @@
 </section>
 <div class="wrap tool-grid">
   <form class="calc" data-tool="fair" novalidate aria-label="Craft fair break-even calculator inputs">
-    <div class="field field-currency"><label for="f-currency-151">Currency</label>
-<select id="f-currency-151" name="currency"><option value="USD" selected>US dollar ($)</option><option value="GBP">British pound (£)</option><option value="EUR">Euro (€)</option><option value="CAD">Canadian dollar (CA$)</option><option value="AUD">Australian dollar (A$)</option><option value="NZD">New Zealand dollar (NZ$)</option><option value="INR">Indian rupee (₹)</option><option value="ZAR">South African rand (R)</option><option value="SGD">Singapore dollar (S$)</option><option value="JPY">Japanese yen (¥)</option><option value="PHP">Philippine peso (₱)</option><option value="MXN">Mexican peso (MX$)</option><option value="BRL">Brazilian real (R$)</option></select></div>
+    <div class="field field-currency"><label for="f-currency-185">Currency</label>
+<select id="f-currency-185" name="currency"><option value="USD" selected>US dollar ($)</option><option value="GBP">British pound (£)</option><option value="EUR">Euro (€)</option><option value="CAD">Canadian dollar (CA$)</option><option value="AUD">Australian dollar (A$)</option><option value="NZD">New Zealand dollar (NZ$)</option><option value="INR">Indian rupee (₹)</option><option value="ZAR">South African rand (R)</option><option value="SGD">Singapore dollar (S$)</option><option value="JPY">Japanese yen (¥)</option><option value="PHP">Philippine peso (₱)</option><option value="MXN">Mexican peso (MX$)</option><option value="BRL">Brazilian real (R$)</option></select></div>
 <fieldset class="group"><legend>Event costs</legend><div class="fields">
-<div class="field"><label for="f-booth-152">Booth or table fee</label>
-<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-booth-152" name="booth" value="85" inputmode="decimal" step="1" min="0"></div></div>
-<div class="field"><label for="f-travel-153">Travel & parking</label>
-<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-travel-153" name="travel" value="20" inputmode="decimal" step="1" min="0"></div></div>
-<div class="field"><label for="f-other-154">Other costs</label>
-<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-other-154" name="other" value="25" inputmode="decimal" step="1" min="0" aria-describedby="f-other-154-h"></div><p class="help" id="f-other-154-h">Food, display items, signage, card reader, share of tent or table.</p></div>
+<div class="field"><label for="f-booth-186">Booth or table fee</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-booth-186" name="booth" value="85" inputmode="decimal" step="1" min="0"></div></div>
+<div class="field"><label for="f-travel-187">Travel & parking</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-travel-187" name="travel" value="20" inputmode="decimal" step="1" min="0"></div></div>
+<div class="field"><label for="f-other-188">Other costs</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-other-188" name="other" value="25" inputmode="decimal" step="1" min="0" aria-describedby="f-other-188-h"></div><p class="help" id="f-other-188-h">Food, display items, signage, card reader, share of tent or table.</p></div>
 </div></fieldset>
 <fieldset class="group"><legend>Sales</legend><div class="fields">
-<div class="field"><label for="f-avgPrice-155">Average sale price</label>
-<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-avgPrice-155" name="avgPrice" value="22" inputmode="decimal" step="0.5" min="0" aria-describedby="f-avgPrice-155-h"></div><p class="help" id="f-avgPrice-155-h">Average per item sold, across your range.</p></div>
-<div class="field"><label for="f-avgCost-156">Average cost per item</label>
-<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-avgCost-156" name="avgCost" value="7" inputmode="decimal" step="0.5" min="0" aria-describedby="f-avgCost-156-h"></div><p class="help" id="f-avgCost-156-h">Materials and packaging. Leave labor out here: the profit line shows what pays your time.</p></div>
-<div class="field"><label for="f-cardSharePct-157">Sales paid by card</label>
-<div class="input has-suf"><input type="number" id="f-cardSharePct-157" name="cardSharePct" value="80" inputmode="decimal" step="5" min="0" max="100"><span class="affix affix-end">%</span></div></div>
-<div class="field"><label for="f-cardPct-158">Card reader fee</label>
-<div class="input has-suf"><input type="number" id="f-cardPct-158" name="cardPct" value="2.6" inputmode="decimal" step="0.1" min="0"><span class="affix affix-end">%</span></div></div>
-<div class="field"><label for="f-cardFixed-159">Card fixed fee</label>
-<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-cardFixed-159" name="cardFixed" value="0.15" inputmode="decimal" step="0.01" min="0"></div></div>
-<div class="field"><label for="f-expectedUnits-160">Items you expect to sell</label>
-<div class="input"><input type="number" id="f-expectedUnits-160" name="expectedUnits" value="25" inputmode="decimal" step="1" min="0"></div></div>
-<div class="field"><label for="f-hours-161">Total hours (setup, event, packdown, travel)</label>
-<div class="input has-suf"><input type="number" id="f-hours-161" name="hours" value="10" inputmode="decimal" step="0.5" min="0"><span class="affix affix-end">hours</span></div></div>
+<div class="field"><label for="f-avgPrice-189">Average sale price</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-avgPrice-189" name="avgPrice" value="22" inputmode="decimal" step="0.5" min="0" aria-describedby="f-avgPrice-189-h"></div><p class="help" id="f-avgPrice-189-h">Average per item sold, across your range.</p></div>
+<div class="field"><label for="f-avgCost-190">Average cost per item</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-avgCost-190" name="avgCost" value="7" inputmode="decimal" step="0.5" min="0" aria-describedby="f-avgCost-190-h"></div><p class="help" id="f-avgCost-190-h">Materials and packaging. Leave labor out here: the profit line shows what pays your time.</p></div>
+<div class="field"><label for="f-cardSharePct-191">Sales paid by card</label>
+<div class="input has-suf"><input type="number" id="f-cardSharePct-191" name="cardSharePct" value="80" inputmode="decimal" step="5" min="0" max="100"><span class="affix affix-end">%</span></div></div>
+<div class="field"><label for="f-cardPct-192">Card reader fee</label>
+<div class="input has-suf"><input type="number" id="f-cardPct-192" name="cardPct" value="2.6" inputmode="decimal" step="0.1" min="0"><span class="affix affix-end">%</span></div></div>
+<div class="field"><label for="f-cardFixed-193">Card fixed fee</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-cardFixed-193" name="cardFixed" value="0.15" inputmode="decimal" step="0.01" min="0"></div></div>
+<div class="field"><label for="f-expectedUnits-194">Items you expect to sell</label>
+<div class="input"><input type="number" id="f-expectedUnits-194" name="expectedUnits" value="25" inputmode="decimal" step="1" min="0"></div></div>
+<div class="field"><label for="f-hours-195">Total hours (setup, event, packdown, travel)</label>
+<div class="input has-suf"><input type="number" id="f-hours-195" name="hours" value="10" inputmode="decimal" step="0.5" min="0"><span class="affix affix-end">hours</span></div></div>
 </div></fieldset>
   </form>
   <aside class="results" aria-labelledby="res-h">
@@ -91,6 +91,7 @@
   
   <div class="action-links"><button type="button" class="link-btn" data-copy-link>Copy link to these numbers</button><button type="button" class="link-btn" data-print>Print</button><button type="button" class="link-btn" data-reset>Reset</button></div>
   <p class="toast" role="status" aria-live="polite" data-toast></p>
+  
 </div>
     </div>
   </aside>
@@ -129,14 +130,14 @@
 </svg><span class="brand-name">Maker<span>Margin</span></span></a>
       <p>Free, private pricing tools for people who make things by hand and sell them. No sign-up. Your numbers never leave your browser.</p>
     </div>
-    <div><h2 class="footer-h">Calculators</h2><ul><li><a href="../../tools/handmade-pricing-calculator/">Pricing</a></li><li><a href="../../tools/etsy-fee-calculator/">Etsy fees</a></li><li><a href="../../tools/crochet-pricing-calculator/">Crochet</a></li><li><a href="../../tools/candle-cost-calculator/">Candles</a></li><li><a href="../../tools/resin-calculator/">Resin</a></li><li><a href="../../tools/3d-print-cost-calculator/">3D printing</a></li></ul></div>
-    <div><h2 class="footer-h">More tools</h2><ul><li><a href="../../tools/markup-margin-calculator/">Markup & margin</a></li><li><a href="../../tools/maker-hourly-rate-calculator/">Hourly rate</a></li><li><a href="../../tools/craft-fair-break-even-calculator/">Craft fairs</a></li><li><a href="../../my-products/">My products</a></li><li><a href="../../workbook/">Workbook</a></li></ul></div>
+    <div><h2 class="footer-h">Calculators</h2><ul><li><a href="../../tools/handmade-pricing-calculator/">Pricing</a></li><li><a href="../../tools/etsy-fee-calculator/">Etsy fees</a></li><li><a href="../../tools/crochet-pricing-calculator/">Crochet</a></li><li><a href="../../tools/candle-cost-calculator/">Candles</a></li><li><a href="../../tools/resin-calculator/">Resin</a></li><li><a href="../../tools/jewelry-pricing-calculator/">Jewelry</a></li></ul></div>
+    <div><h2 class="footer-h">More tools</h2><ul><li><a href="../../tools/soap-cost-calculator/">Soap</a></li><li><a href="../../tools/3d-print-cost-calculator/">3D printing</a></li><li><a href="../../tools/markup-margin-calculator/">Markup & margin</a></li><li><a href="../../tools/maker-hourly-rate-calculator/">Hourly rate</a></li><li><a href="../../tools/craft-fair-break-even-calculator/">Craft fairs</a></li><li><a href="../../my-products/">My products</a></li><li><a href="../../workbook/">Workbook</a></li></ul></div>
     <div><h2 class="footer-h">MakerMargin</h2><ul><li><a href="../../guides/">Guides</a></li><li><a href="../../resources/">Seller resources</a></li><li><a href="../../about/">About</a></li><li><a href="../../contact/">Contact</a></li><li><a href="../../privacy/">Privacy</a></li><li><a href="../../terms/">Terms</a></li></ul></div>
   </div>
   <div class="wrap footer-base"><p>&copy; 2026 MakerMargin. Calculators give estimates; check fees with each platform before you rely on them.</p></div>
 </footer>
-<script type="module" src="../../assets/js/app.js?v=3b44829f"></script>
-<script type="module" src="../../assets/js/tools.js?v=3b44829f"></script>
+<script type="module" src="../../assets/js/app.js?v=ae0f1392"></script>
+<script type="module" src="../../assets/js/tools.js?v=ae0f1392"></script>
 
 </body>
 </html>

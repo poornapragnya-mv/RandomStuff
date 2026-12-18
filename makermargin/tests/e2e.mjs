@@ -140,7 +140,7 @@ await page.selectOption('select[name=currency]', 'GBP');
 (await txt('[data-out=retail]')).includes('£') ? ok('currency switch to GBP') : fail('currency not applied');
 await page.click('[data-add-row]');
 await page.locator('.row').last().locator('[data-k=cost]').fill('5');
-await expect('materials total with new row', '[data-out=materials]', '£11.02');
+await expect('materials total with new row', '[data-out=rowsTotal]', '£11.02');
 await page.fill('[data-save-name]', 'Test necklace');
 await page.click('[data-save]');
 (await txt('[data-toast]')).includes('Saved') ? ok('save product') : fail('save toast missing');
@@ -183,6 +183,22 @@ await page.goto(site + 'tools/etsy-fee-calculator-uk/');
 await expect('UK page total fees', '[data-out=totalFees]', '£3.46');
 await expect('UK page profit', '[data-out=profit]', '£13.84');
 (await page.content()).includes('£3.46 (12.3%)') ? ok('UK worked example matches calculator') : fail('UK worked example mismatch');
+
+// Jewelry: metal 4.5g x 1.10 = 4.95; other 3.5 + 1.2 + .4 = 5.10; labor 30; overhead 15% = 6.01; packaging 1.5 -> 47.56
+await page.goto(site + 'tools/jewelry-pricing-calculator/');
+await page.click('[data-reset]');
+await page.selectOption('select[name=currency]', 'USD');
+await expect('jewelry metal', '[data-out=metal]', '$4.95');
+await expect('jewelry total cost', '[data-out=cost]', '$47.56');
+await page.fill('[data-save-name]', 'Ring');
+await page.click('[data-save]');
+(await page.locator('[data-save-hint]').isVisible()) ? ok('workbook hint after save') : fail('save hint');
+
+// Soap: batch 14.045 / 10 bars = 1.40; + .35 label; labor 2h/10 x 20 = 4; overhead 10%; packaging .4 -> 6.73
+await page.goto(site + 'tools/soap-cost-calculator/');
+await page.click('[data-reset]');
+await expect('soap ingredients per bar', '[data-out=perBarIngredients]', '$1.40');
+await expect('soap total cost per bar', '[data-out=cost]', '$6.73');
 
 // Candle units round trip
 await page.goto(site + 'tools/candle-cost-calculator/');

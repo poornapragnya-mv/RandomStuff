@@ -55,7 +55,7 @@ export function materialsRows(defaults) {
   return `<div class="rows" data-rows="materials" data-default='${esc(JSON.stringify(defaults))}'>
   <div class="rows-head" aria-hidden="true"><span>Material</span><span>Cost per unit</span><span>Units used</span><span></span></div>
   <div class="rows-body"></div>
-  <div class="rows-foot"><button type="button" class="btn btn-ghost btn-sm" data-add-row>+ Add material</button><span class="rows-total">Materials: <strong data-out="materials" data-fmt="money">-</strong></span></div>
+  <div class="rows-foot"><button type="button" class="btn btn-ghost btn-sm" data-add-row>+ Add material</button><span class="rows-total">List total: <strong data-out="rowsTotal" data-fmt="money">-</strong></span></div>
   <template><div class="row">
     <input type="text" data-k="name" aria-label="Material name" placeholder="Material">
     <div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" inputmode="decimal" step="any" min="0" data-k="cost" aria-label="Cost per unit"></div>
@@ -117,6 +117,7 @@ export function resultActions(save = true) {
   ${save ? `<div class="save-row"><label class="sr-only" for="save-name">Product name</label><input type="text" id="save-name" data-save-name placeholder="Product name, e.g. Lavender jar 8oz" maxlength="80"><button type="button" class="btn btn-primary btn-sm" data-save>Save</button></div>` : ''}
   <div class="action-links"><button type="button" class="link-btn" data-copy-link>Copy link to these numbers</button><button type="button" class="link-btn" data-print>Print</button><button type="button" class="link-btn" data-reset>Reset</button></div>
   <p class="toast" role="status" aria-live="polite" data-toast></p>
+  ${save ? `<p class="save-hint" data-save-hint hidden>Pricing your whole range? <a href="${R}workbook/">Get the free spreadsheet workbook →</a></p>` : ''}
 </div>`;
 }
 

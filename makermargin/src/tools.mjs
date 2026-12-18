@@ -1,3 +1,4 @@
+import { moreTools } from './tools-more.mjs';
 import { R } from './layout.mjs';
 import { field, segmented, group, currencyField, materialsRows, pricingFields, pricingOutputs, out } from './form.mjs';
 
@@ -216,7 +217,7 @@ ${pricingOutputs()}`,
 <li><strong>Total fill weight</strong> = fill volume × wax density. Wax weighs less than water, so 8 fl oz of space holds about 6.9 oz of soy wax (8 × 0.86).</li>
 <li><strong>Wax</strong> = total fill weight ÷ (1 + fragrance load), and <strong>fragrance oil</strong> = wax × fragrance load. The oil takes up space in the jar, so we split the total between wax and oil instead of adding oil on top.</li>
 </ol>
-<p>Always weigh wax and fragrance on a scale. Measuring by volume is not accurate enough for candles.</p>
+<p>Always weigh wax and fragrance on a scale. Measuring by volume is not accurate enough for candles. For quick reference, see the <a href="${R}guides/how-much-wax-for-a-candle/">wax and fragrance chart for 4–16 oz jars</a>.</p>
 <h2>What a candle really costs</h2>
 <p>Wax is usually the cheapest part of a container candle. Fragrance oil, the vessel and your time make up most of the cost. That is why the "price = 3 × supply cost" rule many candle makers start with tends to underpay labor on small batches and overcharge on large ones. Divide batch hours across the batch, as this calculator does, and you can see how much bigger batches lower your cost per candle.</p>
 <h2>Safety and labelling</h2>
@@ -484,3 +485,4 @@ ${field({ name: 'hours', label: 'Total hours (setup, event, packdown, travel)', 
     related: ['handmade-pricing-calculator', 'maker-hourly-rate-calculator', 'candle-cost-calculator'],
   },
 ];
+tools.push(...moreTools);

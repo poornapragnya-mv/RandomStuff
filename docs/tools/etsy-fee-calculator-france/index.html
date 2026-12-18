@@ -23,7 +23,7 @@
 <link rel="manifest" href="../../site.webmanifest">
 <link rel="preload" href="../../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/css/site.css?v=3b44829f">
+<link rel="stylesheet" href="../../assets/css/site.css?v=ae0f1392">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Etsy fee calculator for France","url":"https://poornapragnya-mv.github.io/RandomStuff/tools/etsy-fee-calculator-france/","description":"Etsy fees for sellers in France (Dec 2026): 4% + €0.30 processing, 6.5% transaction, 1.14% regulatory fee. Calculate fees and profit in EUR.","applicationCategory":"BusinessApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"MakerMargin","url":"https://poornapragnya-mv.github.io/RandomStuff/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://poornapragnya-mv.github.io/RandomStuff/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://poornapragnya-mv.github.io/RandomStuff/tools/"},{"@type":"ListItem","position":3,"name":"Etsy fees France","item":"https://poornapragnya-mv.github.io/RandomStuff/tools/etsy-fee-calculator-france/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much does Etsy take per sale in France?","acceptedAnswer":{"@type":"Answer","text":"Without Offsite Ads, about 11.64% of the order total plus around €0.48 in fixed fees. On a €33.00 order that is €4.32, or 13.1%. An Offsite Ads sale costs another 12–15%."}},{"@type":"Question","name":"Do fees depend on where my buyer is?","acceptedAnswer":{"@type":"Answer","text":"Mostly no: Etsy sets processing fees by the country of your payment account. The 2.5% conversion fee applies only if you list in a currency other than EUR."}},{"@type":"Question","name":"Are these fees before or after tax?","acceptedAnswer":{"@type":"Answer","text":"Before. Etsy charges VAT on its seller fees to EU sellers unless you have given Etsy a valid VAT number, which raises your real fee cost. Check the VAT lines on your Etsy bill."}}]}</script>
@@ -55,44 +55,44 @@
 <div class="wrap tool-grid">
   <form class="calc" data-tool="etsy" data-key="etsy-FR" novalidate aria-label="Etsy fee calculator for France inputs">
     <fieldset class="group"><legend>Your shop</legend><div class="fields">
-<div class="field field-wide"><label for="f-country-16">Your payment account country</label>
-<select id="f-country-16" name="country" aria-describedby="f-country-16-h"><option value="US">United States (USD)</option><option value="GB">United Kingdom (GBP)</option><option value="CA">Canada (CAD)</option><option value="AU">Australia (AUD)</option><option value="DE">Germany (EUR)</option><option value="FR" selected>France (EUR)</option><option value="IT">Italy (EUR)</option><option value="ES">Spain (EUR)</option><option value="NL">Netherlands (EUR)</option><option value="IN">India (INR)</option></select><p class="help" id="f-country-16-h">Fees depend on where your bank account is, not where your buyer lives.</p></div>
+<div class="field field-wide"><label for="f-country-50">Your payment account country</label>
+<select id="f-country-50" name="country" aria-describedby="f-country-50-h"><option value="US">United States (USD)</option><option value="GB">United Kingdom (GBP)</option><option value="CA">Canada (CAD)</option><option value="AU">Australia (AUD)</option><option value="DE">Germany (EUR)</option><option value="FR" selected>France (EUR)</option><option value="IT">Italy (EUR)</option><option value="ES">Spain (EUR)</option><option value="NL">Netherlands (EUR)</option><option value="IN">India (INR)</option></select><p class="help" id="f-country-50-h">Fees depend on where your bank account is, not where your buyer lives.</p></div>
 <p class="note" data-country-note hidden></p>
 </div></fieldset>
 <fieldset class="group"><legend>The order</legend><div class="fields">
-<div class="field"><label for="f-price-17">Item price</label>
-<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-price-17" name="price" value="28" inputmode="decimal" step="0.01" min="0"></div></div>
-<div class="field"><label for="f-qty-18">Quantity</label>
-<div class="input"><input type="number" id="f-qty-18" name="qty" value="1" inputmode="decimal" step="1" min="1"></div></div>
-<div class="field"><label for="f-shipping-19">Shipping you charge</label>
-<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-shipping-19" name="shipping" value="5" inputmode="decimal" step="0.01" min="0" aria-describedby="f-shipping-19-h"></div><p class="help" id="f-shipping-19-h">Enter 0 if you offer free shipping.</p></div>
-<div class="field"><label for="f-discountPct-20">Sale or coupon discount</label>
-<div class="input has-suf"><input type="number" id="f-discountPct-20" name="discountPct" value="0" inputmode="decimal" step="1" min="0" max="100"><span class="affix affix-end">%</span></div></div>
-<div class="field field-wide"><label for="f-offsite-21">Did an Offsite Ad bring this sale?</label>
-<select id="f-offsite-21" name="offsite"><option value="none" selected>No</option><option value="small">Yes: 15% (shop under $10k yearly sales)</option><option value="large">Yes: 12% (shop over $10k yearly sales)</option></select></div>
-<div class="field field-wide field-check"><input type="checkbox" id="f-conversion-22" name="conversion"><label for="f-conversion-22">Listing currency differs from my bank currency (2.5% conversion fee)</label></div>
+<div class="field"><label for="f-price-51">Item price</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-price-51" name="price" value="28" inputmode="decimal" step="0.01" min="0"></div></div>
+<div class="field"><label for="f-qty-52">Quantity</label>
+<div class="input"><input type="number" id="f-qty-52" name="qty" value="1" inputmode="decimal" step="1" min="1"></div></div>
+<div class="field"><label for="f-shipping-53">Shipping you charge</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-shipping-53" name="shipping" value="5" inputmode="decimal" step="0.01" min="0" aria-describedby="f-shipping-53-h"></div><p class="help" id="f-shipping-53-h">Enter 0 if you offer free shipping.</p></div>
+<div class="field"><label for="f-discountPct-54">Sale or coupon discount</label>
+<div class="input has-suf"><input type="number" id="f-discountPct-54" name="discountPct" value="0" inputmode="decimal" step="1" min="0" max="100"><span class="affix affix-end">%</span></div></div>
+<div class="field field-wide"><label for="f-offsite-55">Did an Offsite Ad bring this sale?</label>
+<select id="f-offsite-55" name="offsite"><option value="none" selected>No</option><option value="small">Yes: 15% (shop under $10k yearly sales)</option><option value="large">Yes: 12% (shop over $10k yearly sales)</option></select></div>
+<div class="field field-wide field-check"><input type="checkbox" id="f-conversion-56" name="conversion"><label for="f-conversion-56">Listing currency differs from my bank currency (2.5% conversion fee)</label></div>
 </div></fieldset>
 <fieldset class="group"><legend>Your costs</legend><div class="fields">
-<div class="field"><label for="f-itemCost-23">Cost to make one item</label>
-<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-itemCost-23" name="itemCost" value="8" inputmode="decimal" step="0.01" min="0" aria-describedby="f-itemCost-23-h"></div><p class="help" id="f-itemCost-23-h">Materials + labor. Work it out with the <a href="../../tools/handmade-pricing-calculator/">pricing calculator</a>.</p></div>
-<div class="field"><label for="f-shippingCost-24">Shipping label you pay</label>
-<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-shippingCost-24" name="shippingCost" value="4.8" inputmode="decimal" step="0.01" min="0"></div></div>
-<div class="field"><label for="f-otherCost-25">Packaging & other</label>
-<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-otherCost-25" name="otherCost" value="0.8" inputmode="decimal" step="0.01" min="0"></div></div>
-<div class="field"><label for="f-target-26">Profit you want per order</label>
-<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-target-26" name="target" value="15" inputmode="decimal" step="0.5" min="0" aria-describedby="f-target-26-h"></div><p class="help" id="f-target-26-h">Used for the "price needed" line.</p></div>
+<div class="field"><label for="f-itemCost-57">Cost to make one item</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-itemCost-57" name="itemCost" value="8" inputmode="decimal" step="0.01" min="0" aria-describedby="f-itemCost-57-h"></div><p class="help" id="f-itemCost-57-h">Materials + labor. Work it out with the <a href="../../tools/handmade-pricing-calculator/">pricing calculator</a>.</p></div>
+<div class="field"><label for="f-shippingCost-58">Shipping label you pay</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-shippingCost-58" name="shippingCost" value="4.8" inputmode="decimal" step="0.01" min="0"></div></div>
+<div class="field"><label for="f-otherCost-59">Packaging & other</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-otherCost-59" name="otherCost" value="0.8" inputmode="decimal" step="0.01" min="0"></div></div>
+<div class="field"><label for="f-target-60">Profit you want per order</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-target-60" name="target" value="15" inputmode="decimal" step="0.5" min="0" aria-describedby="f-target-60-h"></div><p class="help" id="f-target-60-h">Used for the "price needed" line.</p></div>
 </div></fieldset>
 <details class="group advanced"><summary>Fee rates (edit if Etsy changes them)</summary><div class="fields">
-<div class="field"><label for="f-listing-27">Listing fee per item</label>
-<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-listing-27" name="listing" value="0.18" inputmode="decimal" step="0.01" min="0" aria-describedby="f-listing-27-h"></div><p class="help" id="f-listing-27-h">US$0.20, shown in your currency.</p></div>
-<div class="field"><label for="f-procPct-28">Payment processing</label>
-<div class="input has-suf"><input type="number" id="f-procPct-28" name="procPct" value="4" inputmode="decimal" step="0.01" min="0"><span class="affix affix-end">%</span></div></div>
-<div class="field"><label for="f-procFixed-29">Processing fixed fee</label>
-<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-procFixed-29" name="procFixed" value="0.3" inputmode="decimal" step="0.01" min="0"></div></div>
-<div class="field"><label for="f-regPct-30">Regulatory operating fee</label>
-<div class="input has-suf"><input type="number" id="f-regPct-30" name="regPct" value="1.14" inputmode="decimal" step="0.01" min="0"><span class="affix affix-end">%</span></div></div>
-<div class="field"><label for="f-offsiteCap-31">Offsite Ads cap per order</label>
-<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-offsiteCap-31" name="offsiteCap" value="92" inputmode="decimal" step="1" min="0" aria-describedby="f-offsiteCap-31-h"></div><p class="help" id="f-offsiteCap-31-h">Etsy caps this fee at US$100 per order.</p></div>
+<div class="field"><label for="f-listing-61">Listing fee per item</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-listing-61" name="listing" value="0.18" inputmode="decimal" step="0.01" min="0" aria-describedby="f-listing-61-h"></div><p class="help" id="f-listing-61-h">US$0.20, shown in your currency.</p></div>
+<div class="field"><label for="f-procPct-62">Payment processing</label>
+<div class="input has-suf"><input type="number" id="f-procPct-62" name="procPct" value="4" inputmode="decimal" step="0.01" min="0"><span class="affix affix-end">%</span></div></div>
+<div class="field"><label for="f-procFixed-63">Processing fixed fee</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-procFixed-63" name="procFixed" value="0.3" inputmode="decimal" step="0.01" min="0"></div></div>
+<div class="field"><label for="f-regPct-64">Regulatory operating fee</label>
+<div class="input has-suf"><input type="number" id="f-regPct-64" name="regPct" value="1.14" inputmode="decimal" step="0.01" min="0"><span class="affix affix-end">%</span></div></div>
+<div class="field"><label for="f-offsiteCap-65">Offsite Ads cap per order</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-offsiteCap-65" name="offsiteCap" value="92" inputmode="decimal" step="1" min="0" aria-describedby="f-offsiteCap-65-h"></div><p class="help" id="f-offsiteCap-65-h">Etsy caps this fee at US$100 per order.</p></div>
 </div></details>
   </form>
   <aside class="results" aria-labelledby="res-h">
@@ -129,6 +129,7 @@
   <div class="save-row"><label class="sr-only" for="save-name">Product name</label><input type="text" id="save-name" data-save-name placeholder="Product name, e.g. Lavender jar 8oz" maxlength="80"><button type="button" class="btn btn-primary btn-sm" data-save>Save</button></div>
   <div class="action-links"><button type="button" class="link-btn" data-copy-link>Copy link to these numbers</button><button type="button" class="link-btn" data-print>Print</button><button type="button" class="link-btn" data-reset>Reset</button></div>
   <p class="toast" role="status" aria-live="polite" data-toast></p>
+  <p class="save-hint" data-save-hint hidden>Pricing your whole range? <a href="../../workbook/">Get the free spreadsheet workbook →</a></p>
 </div>
     </div>
   </aside>
@@ -190,14 +191,14 @@
 </svg><span class="brand-name">Maker<span>Margin</span></span></a>
       <p>Free, private pricing tools for people who make things by hand and sell them. No sign-up. Your numbers never leave your browser.</p>
     </div>
-    <div><h2 class="footer-h">Calculators</h2><ul><li><a href="../../tools/handmade-pricing-calculator/">Pricing</a></li><li><a href="../../tools/etsy-fee-calculator/">Etsy fees</a></li><li><a href="../../tools/crochet-pricing-calculator/">Crochet</a></li><li><a href="../../tools/candle-cost-calculator/">Candles</a></li><li><a href="../../tools/resin-calculator/">Resin</a></li><li><a href="../../tools/3d-print-cost-calculator/">3D printing</a></li></ul></div>
-    <div><h2 class="footer-h">More tools</h2><ul><li><a href="../../tools/markup-margin-calculator/">Markup & margin</a></li><li><a href="../../tools/maker-hourly-rate-calculator/">Hourly rate</a></li><li><a href="../../tools/craft-fair-break-even-calculator/">Craft fairs</a></li><li><a href="../../my-products/">My products</a></li><li><a href="../../workbook/">Workbook</a></li></ul></div>
+    <div><h2 class="footer-h">Calculators</h2><ul><li><a href="../../tools/handmade-pricing-calculator/">Pricing</a></li><li><a href="../../tools/etsy-fee-calculator/">Etsy fees</a></li><li><a href="../../tools/crochet-pricing-calculator/">Crochet</a></li><li><a href="../../tools/candle-cost-calculator/">Candles</a></li><li><a href="../../tools/resin-calculator/">Resin</a></li><li><a href="../../tools/jewelry-pricing-calculator/">Jewelry</a></li></ul></div>
+    <div><h2 class="footer-h">More tools</h2><ul><li><a href="../../tools/soap-cost-calculator/">Soap</a></li><li><a href="../../tools/3d-print-cost-calculator/">3D printing</a></li><li><a href="../../tools/markup-margin-calculator/">Markup & margin</a></li><li><a href="../../tools/maker-hourly-rate-calculator/">Hourly rate</a></li><li><a href="../../tools/craft-fair-break-even-calculator/">Craft fairs</a></li><li><a href="../../my-products/">My products</a></li><li><a href="../../workbook/">Workbook</a></li></ul></div>
     <div><h2 class="footer-h">MakerMargin</h2><ul><li><a href="../../guides/">Guides</a></li><li><a href="../../resources/">Seller resources</a></li><li><a href="../../about/">About</a></li><li><a href="../../contact/">Contact</a></li><li><a href="../../privacy/">Privacy</a></li><li><a href="../../terms/">Terms</a></li></ul></div>
   </div>
   <div class="wrap footer-base"><p>&copy; 2026 MakerMargin. Calculators give estimates; check fees with each platform before you rely on them.</p></div>
 </footer>
-<script type="module" src="../../assets/js/app.js?v=3b44829f"></script>
-<script type="module" src="../../assets/js/tools.js?v=3b44829f"></script>
+<script type="module" src="../../assets/js/app.js?v=ae0f1392"></script>
+<script type="module" src="../../assets/js/tools.js?v=ae0f1392"></script>
 
 </body>
 </html>

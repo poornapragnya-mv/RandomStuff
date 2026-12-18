@@ -23,7 +23,7 @@
 <link rel="manifest" href="../../site.webmanifest">
 <link rel="preload" href="../../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/css/site.css?v=3b44829f">
+<link rel="stylesheet" href="../../assets/css/site.css?v=ae0f1392">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"3D print cost calculator","url":"https://poornapragnya-mv.github.io/RandomStuff/tools/3d-print-cost-calculator/","description":"Free 3D printing cost calculator. Filament, electricity, printer depreciation, maintenance and failed prints, with labor, markup and selling price.","applicationCategory":"BusinessApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"MakerMargin","url":"https://poornapragnya-mv.github.io/RandomStuff/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://poornapragnya-mv.github.io/RandomStuff/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://poornapragnya-mv.github.io/RandomStuff/tools/"},{"@type":"ListItem","position":3,"name":"3D printing","item":"https://poornapragnya-mv.github.io/RandomStuff/tools/3d-print-cost-calculator/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much does it cost to 3D print something?","acceptedAnswer":{"@type":"Answer","text":"For a typical 50–100 g PLA print, filament costs $1–$2.50. Electricity, machine wear and a failure allowance usually add $0.50–$2. Your hands-on labor is often the biggest cost."}},{"@type":"Question","name":"What markup should I use on 3D prints?","acceptedAnswer":{"@type":"Answer","text":"Many sellers use 2–3× total cost for stock items and more for custom design work. Check that your profit per print hour is worth tying up the printer."}},{"@type":"Question","name":"How much electricity does a 3D printer use?","acceptedAnswer":{"@type":"Answer","text":"A typical consumer FDM printer averages roughly 100–150 W while printing, mostly from the heated bed. A 5-hour print at 120 W uses 0.6 kWh."}},{"@type":"Question","name":"Should I charge for design time?","acceptedAnswer":{"@type":"Answer","text":"Yes, for custom work. Quote design hours separately at your hourly rate, then price the print with this calculator."}}]}</script>
@@ -54,43 +54,43 @@
 </section>
 <div class="wrap tool-grid">
   <form class="calc" data-tool="print3d" novalidate aria-label="3D print cost calculator inputs">
-    <div class="field field-currency"><label for="f-currency-121">Currency</label>
-<select id="f-currency-121" name="currency"><option value="USD" selected>US dollar ($)</option><option value="GBP">British pound (£)</option><option value="EUR">Euro (€)</option><option value="CAD">Canadian dollar (CA$)</option><option value="AUD">Australian dollar (A$)</option><option value="NZD">New Zealand dollar (NZ$)</option><option value="INR">Indian rupee (₹)</option><option value="ZAR">South African rand (R)</option><option value="SGD">Singapore dollar (S$)</option><option value="JPY">Japanese yen (¥)</option><option value="PHP">Philippine peso (₱)</option><option value="MXN">Mexican peso (MX$)</option><option value="BRL">Brazilian real (R$)</option></select></div>
+    <div class="field field-currency"><label for="f-currency-155">Currency</label>
+<select id="f-currency-155" name="currency"><option value="USD" selected>US dollar ($)</option><option value="GBP">British pound (£)</option><option value="EUR">Euro (€)</option><option value="CAD">Canadian dollar (CA$)</option><option value="AUD">Australian dollar (A$)</option><option value="NZD">New Zealand dollar (NZ$)</option><option value="INR">Indian rupee (₹)</option><option value="ZAR">South African rand (R)</option><option value="SGD">Singapore dollar (S$)</option><option value="JPY">Japanese yen (¥)</option><option value="PHP">Philippine peso (₱)</option><option value="MXN">Mexican peso (MX$)</option><option value="BRL">Brazilian real (R$)</option></select></div>
 <fieldset class="group"><legend>The print</legend><div class="fields">
-<div class="field"><label for="f-grams-122">Filament used</label>
-<div class="input has-suf"><input type="number" id="f-grams-122" name="grams" value="85" inputmode="decimal" step="0.1" min="0" aria-describedby="f-grams-122-h"><span class="affix affix-end">g</span></div><p class="help" id="f-grams-122-h">From your slicer, including supports and purge.</p></div>
-<div class="field"><label for="f-hours-123">Print time</label>
-<div class="input has-suf"><input type="number" id="f-hours-123" name="hours" value="4.5" inputmode="decimal" step="0.05" min="0"><span class="affix affix-end">hours</span></div></div>
-<div class="field"><label for="f-spoolPrice-124">Spool price</label>
-<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-spoolPrice-124" name="spoolPrice" value="22" inputmode="decimal" step="0.01" min="0"></div></div>
-<div class="field"><label for="f-spoolGrams-125">Spool weight</label>
-<div class="input has-suf"><input type="number" id="f-spoolGrams-125" name="spoolGrams" value="1000" inputmode="decimal" step="1" min="0"><span class="affix affix-end">g</span></div></div>
+<div class="field"><label for="f-grams-156">Filament used</label>
+<div class="input has-suf"><input type="number" id="f-grams-156" name="grams" value="85" inputmode="decimal" step="0.1" min="0" aria-describedby="f-grams-156-h"><span class="affix affix-end">g</span></div><p class="help" id="f-grams-156-h">From your slicer, including supports and purge.</p></div>
+<div class="field"><label for="f-hours-157">Print time</label>
+<div class="input has-suf"><input type="number" id="f-hours-157" name="hours" value="4.5" inputmode="decimal" step="0.05" min="0"><span class="affix affix-end">hours</span></div></div>
+<div class="field"><label for="f-spoolPrice-158">Spool price</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-spoolPrice-158" name="spoolPrice" value="22" inputmode="decimal" step="0.01" min="0"></div></div>
+<div class="field"><label for="f-spoolGrams-159">Spool weight</label>
+<div class="input has-suf"><input type="number" id="f-spoolGrams-159" name="spoolGrams" value="1000" inputmode="decimal" step="1" min="0"><span class="affix affix-end">g</span></div></div>
 </div></fieldset>
 <fieldset class="group"><legend>Machine</legend><div class="fields">
-<div class="field"><label for="f-watts-126">Average power draw</label>
-<div class="input has-suf"><input type="number" id="f-watts-126" name="watts" value="120" inputmode="decimal" step="1" min="0" aria-describedby="f-watts-126-h"><span class="affix affix-end">W</span></div><p class="help" id="f-watts-126-h">A typical FDM printer averages about 100–150 W while printing, more with an enclosure heater.</p></div>
-<div class="field"><label for="f-kwhPrice-127">Electricity price</label>
-<div class="input has-pre has-suf"><span class="affix" data-cur>$</span><input type="number" id="f-kwhPrice-127" name="kwhPrice" value="0.17" inputmode="decimal" step="0.001" min="0"><span class="affix affix-end">per kWh</span></div></div>
-<div class="field"><label for="f-printerCost-128">Printer cost</label>
-<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-printerCost-128" name="printerCost" value="450" inputmode="decimal" step="1" min="0"></div></div>
-<div class="field"><label for="f-printerLifeHours-129">Expected printer life</label>
-<div class="input has-suf"><input type="number" id="f-printerLifeHours-129" name="printerLifeHours" value="5000" inputmode="decimal" step="100" min="0" aria-describedby="f-printerLifeHours-129-h"><span class="affix affix-end">hours</span></div><p class="help" id="f-printerLifeHours-129-h">Hours of printing before you replace or rebuild it.</p></div>
-<div class="field"><label for="f-maintPerHour-130">Maintenance per print hour</label>
-<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-maintPerHour-130" name="maintPerHour" value="0.04" inputmode="decimal" step="0.01" min="0" aria-describedby="f-maintPerHour-130-h"></div><p class="help" id="f-maintPerHour-130-h">Nozzles, belts, build plates, spare parts.</p></div>
-<div class="field"><label for="f-failPct-131">Failed print rate</label>
-<div class="input has-suf"><input type="number" id="f-failPct-131" name="failPct" value="8" inputmode="decimal" step="1" min="0" max="90"><span class="affix affix-end">%</span></div></div>
+<div class="field"><label for="f-watts-160">Average power draw</label>
+<div class="input has-suf"><input type="number" id="f-watts-160" name="watts" value="120" inputmode="decimal" step="1" min="0" aria-describedby="f-watts-160-h"><span class="affix affix-end">W</span></div><p class="help" id="f-watts-160-h">A typical FDM printer averages about 100–150 W while printing, more with an enclosure heater.</p></div>
+<div class="field"><label for="f-kwhPrice-161">Electricity price</label>
+<div class="input has-pre has-suf"><span class="affix" data-cur>$</span><input type="number" id="f-kwhPrice-161" name="kwhPrice" value="0.17" inputmode="decimal" step="0.001" min="0"><span class="affix affix-end">per kWh</span></div></div>
+<div class="field"><label for="f-printerCost-162">Printer cost</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-printerCost-162" name="printerCost" value="450" inputmode="decimal" step="1" min="0"></div></div>
+<div class="field"><label for="f-printerLifeHours-163">Expected printer life</label>
+<div class="input has-suf"><input type="number" id="f-printerLifeHours-163" name="printerLifeHours" value="5000" inputmode="decimal" step="100" min="0" aria-describedby="f-printerLifeHours-163-h"><span class="affix affix-end">hours</span></div><p class="help" id="f-printerLifeHours-163-h">Hours of printing before you replace or rebuild it.</p></div>
+<div class="field"><label for="f-maintPerHour-164">Maintenance per print hour</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-maintPerHour-164" name="maintPerHour" value="0.04" inputmode="decimal" step="0.01" min="0" aria-describedby="f-maintPerHour-164-h"></div><p class="help" id="f-maintPerHour-164-h">Nozzles, belts, build plates, spare parts.</p></div>
+<div class="field"><label for="f-failPct-165">Failed print rate</label>
+<div class="input has-suf"><input type="number" id="f-failPct-165" name="failPct" value="8" inputmode="decimal" step="1" min="0" max="90"><span class="affix affix-end">%</span></div></div>
 </div></fieldset>
 <fieldset class="group"><legend>Finishing & price</legend><div class="fields">
-<div class="field"><label for="f-laborMin-132">Hands-on time</label>
-<div class="input has-suf"><input type="number" id="f-laborMin-132" name="laborMin" value="15" inputmode="decimal" step="1" min="0" aria-describedby="f-laborMin-132-h"><span class="affix affix-end">minutes</span></div><p class="help" id="f-laborMin-132-h">Slicing, removing supports, sanding, painting, packing.</p></div>
-<div class="field"><label for="f-rate-133">Your hourly rate</label>
-<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-rate-133" name="rate" value="20" inputmode="decimal" step="0.5" min="0"></div></div>
-<div class="field"><label for="f-extras-134">Extras & packaging</label>
-<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-extras-134" name="extras" value="0.8" inputmode="decimal" step="0.01" min="0" aria-describedby="f-extras-134-h"></div><p class="help" id="f-extras-134-h">Magnets, inserts, paint, box.</p></div>
-<div class="field"><label for="f-markupX-135">Markup multiplier</label>
-<div class="input has-pre"><span class="affix">×</span><input type="number" id="f-markupX-135" name="markupX" value="2.5" inputmode="decimal" step="0.1" min="0" aria-describedby="f-markupX-135-h"></div><p class="help" id="f-markupX-135-h">Selling price = total cost × this.</p></div>
-<div class="field field-wide"><label for="f-channel-136">Where it sells</label>
-<select id="f-channel-136" name="channel"><option value="etsyUS" selected>Etsy (US seller): 9.5% + $0.45</option><option value="etsyUK">Etsy (UK seller): 10.98% + £0.36</option><option value="etsyEU">Etsy (Germany / NL seller): 10.5% + €0.48</option><option value="shopify">Own website (Shopify Payments): 2.9% + $0.30</option><option value="inPerson">In person, card reader: 2.6% + $0.15</option><option value="none">No fees</option></select></div>
+<div class="field"><label for="f-laborMin-166">Hands-on time</label>
+<div class="input has-suf"><input type="number" id="f-laborMin-166" name="laborMin" value="15" inputmode="decimal" step="1" min="0" aria-describedby="f-laborMin-166-h"><span class="affix affix-end">minutes</span></div><p class="help" id="f-laborMin-166-h">Slicing, removing supports, sanding, painting, packing.</p></div>
+<div class="field"><label for="f-rate-167">Your hourly rate</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-rate-167" name="rate" value="20" inputmode="decimal" step="0.5" min="0"></div></div>
+<div class="field"><label for="f-extras-168">Extras & packaging</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-extras-168" name="extras" value="0.8" inputmode="decimal" step="0.01" min="0" aria-describedby="f-extras-168-h"></div><p class="help" id="f-extras-168-h">Magnets, inserts, paint, box.</p></div>
+<div class="field"><label for="f-markupX-169">Markup multiplier</label>
+<div class="input has-pre"><span class="affix">×</span><input type="number" id="f-markupX-169" name="markupX" value="2.5" inputmode="decimal" step="0.1" min="0" aria-describedby="f-markupX-169-h"></div><p class="help" id="f-markupX-169-h">Selling price = total cost × this.</p></div>
+<div class="field field-wide"><label for="f-channel-170">Where it sells</label>
+<select id="f-channel-170" name="channel"><option value="etsyUS" selected>Etsy (US seller): 9.5% + $0.45</option><option value="etsyUK">Etsy (UK seller): 10.98% + £0.36</option><option value="etsyEU">Etsy (Germany / NL seller): 10.5% + €0.48</option><option value="shopify">Own website (Shopify Payments): 2.9% + $0.30</option><option value="inPerson">In person, card reader: 2.6% + $0.15</option><option value="none">No fees</option></select></div>
 </div></fieldset>
   </form>
   <aside class="results" aria-labelledby="res-h">
@@ -104,6 +104,7 @@
   <div class="save-row"><label class="sr-only" for="save-name">Product name</label><input type="text" id="save-name" data-save-name placeholder="Product name, e.g. Lavender jar 8oz" maxlength="80"><button type="button" class="btn btn-primary btn-sm" data-save>Save</button></div>
   <div class="action-links"><button type="button" class="link-btn" data-copy-link>Copy link to these numbers</button><button type="button" class="link-btn" data-print>Print</button><button type="button" class="link-btn" data-reset>Reset</button></div>
   <p class="toast" role="status" aria-live="polite" data-toast></p>
+  <p class="save-hint" data-save-hint hidden>Pricing your whole range? <a href="../../workbook/">Get the free spreadsheet workbook →</a></p>
 </div>
     </div>
   </aside>
@@ -148,14 +149,14 @@
 </svg><span class="brand-name">Maker<span>Margin</span></span></a>
       <p>Free, private pricing tools for people who make things by hand and sell them. No sign-up. Your numbers never leave your browser.</p>
     </div>
-    <div><h2 class="footer-h">Calculators</h2><ul><li><a href="../../tools/handmade-pricing-calculator/">Pricing</a></li><li><a href="../../tools/etsy-fee-calculator/">Etsy fees</a></li><li><a href="../../tools/crochet-pricing-calculator/">Crochet</a></li><li><a href="../../tools/candle-cost-calculator/">Candles</a></li><li><a href="../../tools/resin-calculator/">Resin</a></li><li><a href="../../tools/3d-print-cost-calculator/">3D printing</a></li></ul></div>
-    <div><h2 class="footer-h">More tools</h2><ul><li><a href="../../tools/markup-margin-calculator/">Markup & margin</a></li><li><a href="../../tools/maker-hourly-rate-calculator/">Hourly rate</a></li><li><a href="../../tools/craft-fair-break-even-calculator/">Craft fairs</a></li><li><a href="../../my-products/">My products</a></li><li><a href="../../workbook/">Workbook</a></li></ul></div>
+    <div><h2 class="footer-h">Calculators</h2><ul><li><a href="../../tools/handmade-pricing-calculator/">Pricing</a></li><li><a href="../../tools/etsy-fee-calculator/">Etsy fees</a></li><li><a href="../../tools/crochet-pricing-calculator/">Crochet</a></li><li><a href="../../tools/candle-cost-calculator/">Candles</a></li><li><a href="../../tools/resin-calculator/">Resin</a></li><li><a href="../../tools/jewelry-pricing-calculator/">Jewelry</a></li></ul></div>
+    <div><h2 class="footer-h">More tools</h2><ul><li><a href="../../tools/soap-cost-calculator/">Soap</a></li><li><a href="../../tools/3d-print-cost-calculator/">3D printing</a></li><li><a href="../../tools/markup-margin-calculator/">Markup & margin</a></li><li><a href="../../tools/maker-hourly-rate-calculator/">Hourly rate</a></li><li><a href="../../tools/craft-fair-break-even-calculator/">Craft fairs</a></li><li><a href="../../my-products/">My products</a></li><li><a href="../../workbook/">Workbook</a></li></ul></div>
     <div><h2 class="footer-h">MakerMargin</h2><ul><li><a href="../../guides/">Guides</a></li><li><a href="../../resources/">Seller resources</a></li><li><a href="../../about/">About</a></li><li><a href="../../contact/">Contact</a></li><li><a href="../../privacy/">Privacy</a></li><li><a href="../../terms/">Terms</a></li></ul></div>
   </div>
   <div class="wrap footer-base"><p>&copy; 2026 MakerMargin. Calculators give estimates; check fees with each platform before you rely on them.</p></div>
 </footer>
-<script type="module" src="../../assets/js/app.js?v=3b44829f"></script>
-<script type="module" src="../../assets/js/tools.js?v=3b44829f"></script>
+<script type="module" src="../../assets/js/app.js?v=ae0f1392"></script>
+<script type="module" src="../../assets/js/tools.js?v=ae0f1392"></script>
 
 </body>
 </html>

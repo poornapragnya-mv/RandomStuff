@@ -23,7 +23,7 @@
 <link rel="manifest" href="../../site.webmanifest">
 <link rel="preload" href="../../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/css/site.css?v=3b44829f">
+<link rel="stylesheet" href="../../assets/css/site.css?v=ae0f1392">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Candle cost & pricing calculator","url":"https://poornapragnya-mv.github.io/RandomStuff/tools/candle-cost-calculator/","description":"Free candle making cost calculator. Wax and fragrance oil per container, a batch shopping list, cost per candle, and wholesale and retail prices.","applicationCategory":"BusinessApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"MakerMargin","url":"https://poornapragnya-mv.github.io/RandomStuff/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://poornapragnya-mv.github.io/RandomStuff/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://poornapragnya-mv.github.io/RandomStuff/tools/"},{"@type":"ListItem","position":3,"name":"Candles","item":"https://poornapragnya-mv.github.io/RandomStuff/tools/candle-cost-calculator/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much wax do I need for an 8 oz candle?","acceptedAnswer":{"@type":"Answer","text":"An 8 fl oz jar filled to about 90% holds roughly 6.2 oz of soy wax including fragrance. At an 8% fragrance load that is about 5.7 oz of wax and 0.46 oz of fragrance oil. Measure your actual jar with water: labelled sizes vary."}},{"@type":"Question","name":"What fragrance load should I use?","acceptedAnswer":{"@type":"Answer","text":"Many soy candle makers use 6–10%. Check your wax’s maximum and your fragrance supplier’s guidance, and test-burn. More oil is not always a stronger scent throw, and too much can seep out or affect burning."}},{"@type":"Question","name":"How much does it cost to make a candle?","acceptedAnswer":{"@type":"Answer","text":"For a typical 8 oz soy jar candle, supplies usually come to $3–$6 depending on fragrance and vessel. Labor, overhead and packaging can double that, which is why handmade candles often retail at $18–$35."}},{"@type":"Question","name":"What is a good profit margin for candles?","acceptedAnswer":{"@type":"Answer","text":"Enough to cover wholesale. If you plan to sell to shops, your wholesale price must still cover all costs, so retail needs to be about double that. A retail margin of 50% or more after fees leaves room for wholesale."}}]}</script>
@@ -54,62 +54,62 @@
 </section>
 <div class="wrap tool-grid">
   <form class="calc" data-tool="candle" novalidate aria-label="Candle cost &amp; pricing calculator inputs">
-    <div class="field field-currency"><label for="f-currency-57">Currency</label>
-<select id="f-currency-57" name="currency"><option value="USD" selected>US dollar ($)</option><option value="GBP">British pound (£)</option><option value="EUR">Euro (€)</option><option value="CAD">Canadian dollar (CA$)</option><option value="AUD">Australian dollar (A$)</option><option value="NZD">New Zealand dollar (NZ$)</option><option value="INR">Indian rupee (₹)</option><option value="ZAR">South African rand (R)</option><option value="SGD">Singapore dollar (S$)</option><option value="JPY">Japanese yen (¥)</option><option value="PHP">Philippine peso (₱)</option><option value="MXN">Mexican peso (MX$)</option><option value="BRL">Brazilian real (R$)</option></select></div>
+    <div class="field field-currency"><label for="f-currency-91">Currency</label>
+<select id="f-currency-91" name="currency"><option value="USD" selected>US dollar ($)</option><option value="GBP">British pound (£)</option><option value="EUR">Euro (€)</option><option value="CAD">Canadian dollar (CA$)</option><option value="AUD">Australian dollar (A$)</option><option value="NZD">New Zealand dollar (NZ$)</option><option value="INR">Indian rupee (₹)</option><option value="ZAR">South African rand (R)</option><option value="SGD">Singapore dollar (S$)</option><option value="JPY">Japanese yen (¥)</option><option value="PHP">Philippine peso (₱)</option><option value="MXN">Mexican peso (MX$)</option><option value="BRL">Brazilian real (R$)</option></select></div>
 <fieldset class="group"><legend>Vessel & batch</legend><div class="fields">
-<fieldset class="field field-wide seg-field"><legend>Units</legend><div class="segmented" role="radiogroup"><input type="radio" id="f-unitsimperial-59" name="units" value="imperial" checked><label for="f-unitsimperial-59">US (fl oz, lb)</label><input type="radio" id="f-unitsmetric-60" name="units" value="metric"><label for="f-unitsmetric-60">Metric (ml, kg)</label></div></fieldset>
-<div class="field"><label for="f-capacity-61">Vessel capacity (to the brim, in water)</label>
-<div class="input has-suf"><input type="number" id="f-capacity-61" name="capacity" value="8" inputmode="decimal" step="0.1" min="0" aria-describedby="f-capacity-61-h"><span class="affix affix-end"><span data-unit-cap>fl oz</span></span></div><p class="help" id="f-capacity-61-h">Fill the empty vessel with water and measure it. A jar sold as "8 oz" often holds a different amount.</p></div>
-<div class="field"><label for="f-fillPct-62">Fill level</label>
-<div class="input has-suf"><input type="number" id="f-fillPct-62" name="fillPct" value="90" inputmode="decimal" step="1" min="0" max="100" aria-describedby="f-fillPct-62-h"><span class="affix affix-end">%</span></div><p class="help" id="f-fillPct-62-h">Most candles stop about 1/2 inch below the rim (~90%).</p></div>
-<div class="field"><label for="f-count-63">Candles in this batch</label>
-<div class="input"><input type="number" id="f-count-63" name="count" value="12" inputmode="decimal" step="1" min="1"></div></div>
-<div class="field"><label for="f-density-64">Wax type</label>
-<select id="f-density-64" name="density" aria-describedby="f-density-64-h"><option value="0.86" selected>Soy wax</option><option value="0.861">Paraffin</option><option value="0.88">Coconut / coconut-soy</option><option value="0.96">Beeswax</option></select><p class="help" id="f-density-64-h">Sets how much wax weight fits in a fluid volume (approx. 0.86 for soy).</p></div>
-<div class="field"><label for="f-loadPct-65">Fragrance load</label>
-<div class="input has-suf"><input type="number" id="f-loadPct-65" name="loadPct" value="8" inputmode="decimal" step="0.5" min="0" max="15" aria-describedby="f-loadPct-65-h"><span class="affix affix-end">%</span></div><p class="help" id="f-loadPct-65-h">Percent of wax weight. Never exceed your wax supplier’s maximum (often 10–12%).</p></div>
+<fieldset class="field field-wide seg-field"><legend>Units</legend><div class="segmented" role="radiogroup"><input type="radio" id="f-unitsimperial-93" name="units" value="imperial" checked><label for="f-unitsimperial-93">US (fl oz, lb)</label><input type="radio" id="f-unitsmetric-94" name="units" value="metric"><label for="f-unitsmetric-94">Metric (ml, kg)</label></div></fieldset>
+<div class="field"><label for="f-capacity-95">Vessel capacity (to the brim, in water)</label>
+<div class="input has-suf"><input type="number" id="f-capacity-95" name="capacity" value="8" inputmode="decimal" step="0.1" min="0" aria-describedby="f-capacity-95-h"><span class="affix affix-end"><span data-unit-cap>fl oz</span></span></div><p class="help" id="f-capacity-95-h">Fill the empty vessel with water and measure it. A jar sold as "8 oz" often holds a different amount.</p></div>
+<div class="field"><label for="f-fillPct-96">Fill level</label>
+<div class="input has-suf"><input type="number" id="f-fillPct-96" name="fillPct" value="90" inputmode="decimal" step="1" min="0" max="100" aria-describedby="f-fillPct-96-h"><span class="affix affix-end">%</span></div><p class="help" id="f-fillPct-96-h">Most candles stop about 1/2 inch below the rim (~90%).</p></div>
+<div class="field"><label for="f-count-97">Candles in this batch</label>
+<div class="input"><input type="number" id="f-count-97" name="count" value="12" inputmode="decimal" step="1" min="1"></div></div>
+<div class="field"><label for="f-density-98">Wax type</label>
+<select id="f-density-98" name="density" aria-describedby="f-density-98-h"><option value="0.86" selected>Soy wax</option><option value="0.861">Paraffin</option><option value="0.88">Coconut / coconut-soy</option><option value="0.96">Beeswax</option></select><p class="help" id="f-density-98-h">Sets how much wax weight fits in a fluid volume (approx. 0.86 for soy).</p></div>
+<div class="field"><label for="f-loadPct-99">Fragrance load</label>
+<div class="input has-suf"><input type="number" id="f-loadPct-99" name="loadPct" value="8" inputmode="decimal" step="0.5" min="0" max="15" aria-describedby="f-loadPct-99-h"><span class="affix affix-end">%</span></div><p class="help" id="f-loadPct-99-h">Percent of wax weight. Never exceed your wax supplier’s maximum (often 10–12%).</p></div>
 </div></fieldset>
 <fieldset class="group"><legend>Supply prices</legend><div class="fields">
-<div class="field"><label for="f-waxPrice-66">Wax price</label>
-<div class="input has-pre has-suf"><span class="affix" data-cur>$</span><input type="number" id="f-waxPrice-66" name="waxPrice" value="3.2" inputmode="decimal" step="0.01" min="0"><span class="affix affix-end"><span data-unit-wax>per lb</span></span></div></div>
-<div class="field"><label for="f-fragPrice-67">Fragrance oil price</label>
-<div class="input has-pre has-suf"><span class="affix" data-cur>$</span><input type="number" id="f-fragPrice-67" name="fragPrice" value="2.1" inputmode="decimal" step="0.01" min="0"><span class="affix affix-end"><span data-unit-frag>per oz</span></span></div></div>
-<div class="field"><label for="f-vesselCost-68">Vessel (jar/tin) each</label>
-<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-vesselCost-68" name="vesselCost" value="1.6" inputmode="decimal" step="0.01" min="0"></div></div>
-<div class="field"><label for="f-wickCost-69">Wick each</label>
-<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-wickCost-69" name="wickCost" value="0.12" inputmode="decimal" step="0.01" min="0"></div></div>
-<div class="field"><label for="f-wicks-70">Wicks per candle</label>
-<div class="input"><input type="number" id="f-wicks-70" name="wicks" value="1" inputmode="decimal" step="1" min="1"></div></div>
-<div class="field"><label for="f-labelCost-71">Label, lid & warning sticker</label>
-<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-labelCost-71" name="labelCost" value="0.45" inputmode="decimal" step="0.01" min="0"></div></div>
-<div class="field"><label for="f-dyeCost-72">Dye / extras per candle</label>
-<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-dyeCost-72" name="dyeCost" value="0" inputmode="decimal" step="0.01" min="0"></div></div>
+<div class="field"><label for="f-waxPrice-100">Wax price</label>
+<div class="input has-pre has-suf"><span class="affix" data-cur>$</span><input type="number" id="f-waxPrice-100" name="waxPrice" value="3.2" inputmode="decimal" step="0.01" min="0"><span class="affix affix-end"><span data-unit-wax>per lb</span></span></div></div>
+<div class="field"><label for="f-fragPrice-101">Fragrance oil price</label>
+<div class="input has-pre has-suf"><span class="affix" data-cur>$</span><input type="number" id="f-fragPrice-101" name="fragPrice" value="2.1" inputmode="decimal" step="0.01" min="0"><span class="affix affix-end"><span data-unit-frag>per oz</span></span></div></div>
+<div class="field"><label for="f-vesselCost-102">Vessel (jar/tin) each</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-vesselCost-102" name="vesselCost" value="1.6" inputmode="decimal" step="0.01" min="0"></div></div>
+<div class="field"><label for="f-wickCost-103">Wick each</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-wickCost-103" name="wickCost" value="0.12" inputmode="decimal" step="0.01" min="0"></div></div>
+<div class="field"><label for="f-wicks-104">Wicks per candle</label>
+<div class="input"><input type="number" id="f-wicks-104" name="wicks" value="1" inputmode="decimal" step="1" min="1"></div></div>
+<div class="field"><label for="f-labelCost-105">Label, lid & warning sticker</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-labelCost-105" name="labelCost" value="0.45" inputmode="decimal" step="0.01" min="0"></div></div>
+<div class="field"><label for="f-dyeCost-106">Dye / extras per candle</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-dyeCost-106" name="dyeCost" value="0" inputmode="decimal" step="0.01" min="0"></div></div>
 </div></fieldset>
 <fieldset class="group"><legend>Your time & overhead</legend><div class="fields">
-<div class="field"><label for="f-hours-73">Hours for the whole batch</label>
-<div class="input has-suf"><input type="number" id="f-hours-73" name="hours" value="2.5" inputmode="decimal" step="0.05" min="0" aria-describedby="f-hours-73-h"><span class="affix affix-end">hours</span></div><p class="help" id="f-hours-73-h">Prep, melting, pouring, curing checks, labelling, cleanup. Divided across the batch.</p></div>
-<div class="field"><label for="f-rate-74">Your hourly rate</label>
-<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-rate-74" name="rate" value="20" inputmode="decimal" step="0.5" min="0" aria-describedby="f-rate-74-h"></div><p class="help" id="f-rate-74-h">Not sure? Use the <a href="../../tools/maker-hourly-rate-calculator/">hourly rate calculator</a>.</p></div>
-<div class="field"><label for="f-overheadPct-75">Overhead</label>
-<div class="input has-suf"><input type="number" id="f-overheadPct-75" name="overheadPct" value="10" inputmode="decimal" step="1" min="0" aria-describedby="f-overheadPct-75-h"><span class="affix affix-end">%</span></div><p class="help" id="f-overheadPct-75-h">Tools, electricity, rent, software, photography. Added on top of materials and labor.</p></div>
-<div class="field"><label for="f-packaging-76">Packaging per item</label>
-<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-packaging-76" name="packaging" value="0.9" inputmode="decimal" step="0.05" min="0" aria-describedby="f-packaging-76-h"></div><p class="help" id="f-packaging-76-h">Box, tissue, tags, thank-you card.</p></div>
+<div class="field"><label for="f-hours-107">Hours for the whole batch</label>
+<div class="input has-suf"><input type="number" id="f-hours-107" name="hours" value="2.5" inputmode="decimal" step="0.05" min="0" aria-describedby="f-hours-107-h"><span class="affix affix-end">hours</span></div><p class="help" id="f-hours-107-h">Prep, melting, pouring, curing checks, labelling, cleanup. Divided across the batch.</p></div>
+<div class="field"><label for="f-rate-108">Your hourly rate</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-rate-108" name="rate" value="20" inputmode="decimal" step="0.5" min="0" aria-describedby="f-rate-108-h"></div><p class="help" id="f-rate-108-h">Not sure? Use the <a href="../../tools/maker-hourly-rate-calculator/">hourly rate calculator</a>.</p></div>
+<div class="field"><label for="f-overheadPct-109">Overhead</label>
+<div class="input has-suf"><input type="number" id="f-overheadPct-109" name="overheadPct" value="10" inputmode="decimal" step="1" min="0" aria-describedby="f-overheadPct-109-h"><span class="affix affix-end">%</span></div><p class="help" id="f-overheadPct-109-h">Tools, electricity, rent, software, photography. Added on top of materials and labor.</p></div>
+<div class="field"><label for="f-packaging-110">Packaging per item</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-packaging-110" name="packaging" value="0.9" inputmode="decimal" step="0.05" min="0" aria-describedby="f-packaging-110-h"></div><p class="help" id="f-packaging-110-h">Box, tissue, tags, thank-you card.</p></div>
 </div></fieldset><fieldset class="group"><legend>How you sell & price</legend><div class="fields">
-<div class="field field-wide"><label for="f-channel-77">Where it sells</label>
-<select id="f-channel-77" name="channel" aria-describedby="f-channel-77-h"><option value="etsyUS" selected>Etsy (US seller): 9.5% + $0.45</option><option value="etsyUK">Etsy (UK seller): 10.98% + £0.36</option><option value="etsyEU">Etsy (Germany / NL seller): 10.5% + €0.48</option><option value="shopify">Own website (Shopify Payments): 2.9% + $0.30</option><option value="inPerson">In person, card reader: 2.6% + $0.15</option><option value="none">No fees (wholesale, cash)</option><option value="custom">Custom fee…</option></select><p class="help" id="f-channel-77-h">Approximate per-sale fees, excluding Offsite Ads. Need detail? Use the <a href="../../tools/etsy-fee-calculator/">Etsy fee calculator</a>.</p></div>
-<div class="field" data-show-when="channel=custom"><label for="f-feePct-78">Custom fee</label>
-<div class="input has-suf"><input type="number" id="f-feePct-78" name="feePct" value="5" inputmode="decimal" step="any" min="0"><span class="affix affix-end">%</span></div></div>
-<div class="field" data-show-when="channel=custom"><label for="f-feeFixed-79">Custom fixed fee</label>
-<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-feeFixed-79" name="feeFixed" value="0.3" inputmode="decimal" step="any" min="0"></div></div>
-<fieldset class="field field-wide seg-field"><legend>Pricing method</legend><div class="segmented" role="radiogroup"><input type="radio" id="f-methodmultiplier-81" name="method" value="multiplier" checked><label for="f-methodmultiplier-81">Cost × multiplier</label><input type="radio" id="f-methodmargin-82" name="method" value="margin"><label for="f-methodmargin-82">Target profit margin</label></div></fieldset>
-<div class="field" data-show-when="method=multiplier"><label for="f-wholesaleX-83">Wholesale multiplier</label>
-<div class="input has-pre"><span class="affix">×</span><input type="number" id="f-wholesaleX-83" name="wholesaleX" value="2" inputmode="decimal" step="0.1" min="0" aria-describedby="f-wholesaleX-83-h"></div><p class="help" id="f-wholesaleX-83-h">Wholesale = total cost × this. 2 is the common rule.</p></div>
-<div class="field"><label for="f-retailX-84">Retail multiplier</label>
-<div class="input has-pre"><span class="affix">×</span><input type="number" id="f-retailX-84" name="retailX" value="2" inputmode="decimal" step="0.1" min="0" aria-describedby="f-retailX-84-h"></div><p class="help" id="f-retailX-84-h">Retail = wholesale × this. Shops expect about 2.</p></div>
-<div class="field" data-show-when="method=margin"><label for="f-marginPct-85">Profit margin after fees</label>
-<div class="input has-suf"><input type="number" id="f-marginPct-85" name="marginPct" value="40" inputmode="decimal" step="1" min="0" max="90" aria-describedby="f-marginPct-85-h"><span class="affix affix-end">%</span></div><p class="help" id="f-marginPct-85-h">Share of the retail price you keep as profit, after costs and fees.</p></div>
-<div class="field"><label for="f-rounding-86">Round prices</label>
-<select id="f-rounding-86" name="rounding"><option value="none">No rounding</option><option value="99" selected>Up to .99</option><option value="95">Up to .95</option><option value="whole">Up to a whole number</option><option value="5">Up to the next 5</option></select></div>
+<div class="field field-wide"><label for="f-channel-111">Where it sells</label>
+<select id="f-channel-111" name="channel" aria-describedby="f-channel-111-h"><option value="etsyUS" selected>Etsy (US seller): 9.5% + $0.45</option><option value="etsyUK">Etsy (UK seller): 10.98% + £0.36</option><option value="etsyEU">Etsy (Germany / NL seller): 10.5% + €0.48</option><option value="shopify">Own website (Shopify Payments): 2.9% + $0.30</option><option value="inPerson">In person, card reader: 2.6% + $0.15</option><option value="none">No fees (wholesale, cash)</option><option value="custom">Custom fee…</option></select><p class="help" id="f-channel-111-h">Approximate per-sale fees, excluding Offsite Ads. Need detail? Use the <a href="../../tools/etsy-fee-calculator/">Etsy fee calculator</a>.</p></div>
+<div class="field" data-show-when="channel=custom"><label for="f-feePct-112">Custom fee</label>
+<div class="input has-suf"><input type="number" id="f-feePct-112" name="feePct" value="5" inputmode="decimal" step="any" min="0"><span class="affix affix-end">%</span></div></div>
+<div class="field" data-show-when="channel=custom"><label for="f-feeFixed-113">Custom fixed fee</label>
+<div class="input has-pre"><span class="affix" data-cur>$</span><input type="number" id="f-feeFixed-113" name="feeFixed" value="0.3" inputmode="decimal" step="any" min="0"></div></div>
+<fieldset class="field field-wide seg-field"><legend>Pricing method</legend><div class="segmented" role="radiogroup"><input type="radio" id="f-methodmultiplier-115" name="method" value="multiplier" checked><label for="f-methodmultiplier-115">Cost × multiplier</label><input type="radio" id="f-methodmargin-116" name="method" value="margin"><label for="f-methodmargin-116">Target profit margin</label></div></fieldset>
+<div class="field" data-show-when="method=multiplier"><label for="f-wholesaleX-117">Wholesale multiplier</label>
+<div class="input has-pre"><span class="affix">×</span><input type="number" id="f-wholesaleX-117" name="wholesaleX" value="2" inputmode="decimal" step="0.1" min="0" aria-describedby="f-wholesaleX-117-h"></div><p class="help" id="f-wholesaleX-117-h">Wholesale = total cost × this. 2 is the common rule.</p></div>
+<div class="field"><label for="f-retailX-118">Retail multiplier</label>
+<div class="input has-pre"><span class="affix">×</span><input type="number" id="f-retailX-118" name="retailX" value="2" inputmode="decimal" step="0.1" min="0" aria-describedby="f-retailX-118-h"></div><p class="help" id="f-retailX-118-h">Retail = wholesale × this. Shops expect about 2.</p></div>
+<div class="field" data-show-when="method=margin"><label for="f-marginPct-119">Profit margin after fees</label>
+<div class="input has-suf"><input type="number" id="f-marginPct-119" name="marginPct" value="40" inputmode="decimal" step="1" min="0" max="90" aria-describedby="f-marginPct-119-h"><span class="affix affix-end">%</span></div><p class="help" id="f-marginPct-119-h">Share of the retail price you keep as profit, after costs and fees.</p></div>
+<div class="field"><label for="f-rounding-120">Round prices</label>
+<select id="f-rounding-120" name="rounding"><option value="none">No rounding</option><option value="99" selected>Up to .99</option><option value="95">Up to .95</option><option value="whole">Up to a whole number</option><option value="5">Up to the next 5</option></select></div>
 </div></fieldset>
   </form>
   <aside class="results" aria-labelledby="res-h">
@@ -147,6 +147,7 @@
   <div class="save-row"><label class="sr-only" for="save-name">Product name</label><input type="text" id="save-name" data-save-name placeholder="Product name, e.g. Lavender jar 8oz" maxlength="80"><button type="button" class="btn btn-primary btn-sm" data-save>Save</button></div>
   <div class="action-links"><button type="button" class="link-btn" data-copy-link>Copy link to these numbers</button><button type="button" class="link-btn" data-print>Print</button><button type="button" class="link-btn" data-reset>Reset</button></div>
   <p class="toast" role="status" aria-live="polite" data-toast></p>
+  <p class="save-hint" data-save-hint hidden>Pricing your whole range? <a href="../../workbook/">Get the free spreadsheet workbook →</a></p>
 </div>
     </div>
   </aside>
@@ -160,7 +161,7 @@
 <li><strong>Total fill weight</strong> = fill volume × wax density. Wax weighs less than water, so 8 fl oz of space holds about 6.9 oz of soy wax (8 × 0.86).</li>
 <li><strong>Wax</strong> = total fill weight ÷ (1 + fragrance load), and <strong>fragrance oil</strong> = wax × fragrance load. The oil takes up space in the jar, so we split the total between wax and oil instead of adding oil on top.</li>
 </ol>
-<p>Always weigh wax and fragrance on a scale. Measuring by volume is not accurate enough for candles.</p>
+<p>Always weigh wax and fragrance on a scale. Measuring by volume is not accurate enough for candles. For quick reference, see the <a href="../../guides/how-much-wax-for-a-candle/">wax and fragrance chart for 4–16 oz jars</a>.</p>
 <h2>What a candle really costs</h2>
 <p>Wax is usually the cheapest part of a container candle. Fragrance oil, the vessel and your time make up most of the cost. That is why the "price = 3 × supply cost" rule many candle makers start with tends to underpay labor on small batches and overcharge on large ones. Divide batch hours across the batch, as this calculator does, and you can see how much bigger batches lower your cost per candle.</p>
 <h2>Safety and labelling</h2>
@@ -190,14 +191,14 @@
 </svg><span class="brand-name">Maker<span>Margin</span></span></a>
       <p>Free, private pricing tools for people who make things by hand and sell them. No sign-up. Your numbers never leave your browser.</p>
     </div>
-    <div><h2 class="footer-h">Calculators</h2><ul><li><a href="../../tools/handmade-pricing-calculator/">Pricing</a></li><li><a href="../../tools/etsy-fee-calculator/">Etsy fees</a></li><li><a href="../../tools/crochet-pricing-calculator/">Crochet</a></li><li><a href="../../tools/candle-cost-calculator/">Candles</a></li><li><a href="../../tools/resin-calculator/">Resin</a></li><li><a href="../../tools/3d-print-cost-calculator/">3D printing</a></li></ul></div>
-    <div><h2 class="footer-h">More tools</h2><ul><li><a href="../../tools/markup-margin-calculator/">Markup & margin</a></li><li><a href="../../tools/maker-hourly-rate-calculator/">Hourly rate</a></li><li><a href="../../tools/craft-fair-break-even-calculator/">Craft fairs</a></li><li><a href="../../my-products/">My products</a></li><li><a href="../../workbook/">Workbook</a></li></ul></div>
+    <div><h2 class="footer-h">Calculators</h2><ul><li><a href="../../tools/handmade-pricing-calculator/">Pricing</a></li><li><a href="../../tools/etsy-fee-calculator/">Etsy fees</a></li><li><a href="../../tools/crochet-pricing-calculator/">Crochet</a></li><li><a href="../../tools/candle-cost-calculator/">Candles</a></li><li><a href="../../tools/resin-calculator/">Resin</a></li><li><a href="../../tools/jewelry-pricing-calculator/">Jewelry</a></li></ul></div>
+    <div><h2 class="footer-h">More tools</h2><ul><li><a href="../../tools/soap-cost-calculator/">Soap</a></li><li><a href="../../tools/3d-print-cost-calculator/">3D printing</a></li><li><a href="../../tools/markup-margin-calculator/">Markup & margin</a></li><li><a href="../../tools/maker-hourly-rate-calculator/">Hourly rate</a></li><li><a href="../../tools/craft-fair-break-even-calculator/">Craft fairs</a></li><li><a href="../../my-products/">My products</a></li><li><a href="../../workbook/">Workbook</a></li></ul></div>
     <div><h2 class="footer-h">MakerMargin</h2><ul><li><a href="../../guides/">Guides</a></li><li><a href="../../resources/">Seller resources</a></li><li><a href="../../about/">About</a></li><li><a href="../../contact/">Contact</a></li><li><a href="../../privacy/">Privacy</a></li><li><a href="../../terms/">Terms</a></li></ul></div>
   </div>
   <div class="wrap footer-base"><p>&copy; 2026 MakerMargin. Calculators give estimates; check fees with each platform before you rely on them.</p></div>
 </footer>
-<script type="module" src="../../assets/js/app.js?v=3b44829f"></script>
-<script type="module" src="../../assets/js/tools.js?v=3b44829f"></script>
+<script type="module" src="../../assets/js/app.js?v=ae0f1392"></script>
+<script type="module" src="../../assets/js/tools.js?v=ae0f1392"></script>
 
 </body>
 </html>

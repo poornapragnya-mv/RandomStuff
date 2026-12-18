@@ -11,8 +11,8 @@ Static site with no runtime dependencies or backend: it costs **$0 to run** on G
 
 | Area | Contents |
 |---|---|
-| Calculators (9 + 9 country pages) | Handmade pricing, Etsy fees (10 countries, plus dedicated UK/Canada/Australia/Germany/France/Italy/Spain/Netherlands/India pages), crochet/knitting, candle cost, epoxy resin, 3D print cost, markup vs margin, maker hourly rate, craft fair break-even |
-| Guides (10) | Long-form, original pricing guides with worked examples, each linked to a calculator |
+| Calculators (11 + 9 country pages) | Handmade pricing, jewelry, soap, Etsy fees (10 countries, plus dedicated UK/Canada/Australia/Germany/France/Italy/Spain/Netherlands/India pages), crochet/knitting, candle cost, epoxy resin, 3D print cost, markup vs margin, maker hourly rate, craft fair break-even |
+| Guides (11) | Long-form, original pricing guides with worked examples, each linked to a calculator |
 | Retention | Save products (localStorage), "My products" table, CSV export, shareable links that encode inputs, print view |
 | Product | Free Starter Workbook (.xlsx) on the site; Pro Workbook generated locally for sale |
 | SEO | Unique titles and descriptions, canonical URLs, Open Graph images, JSON-LD (WebSite, WebApplication, Article, FAQPage, BreadcrumbList, Product), sitemap.xml, robots.txt, 404 page |

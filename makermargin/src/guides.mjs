@@ -1,4 +1,11 @@
 import { R } from './layout.mjs';
+import { candle } from '../static/assets/js/calc.js';
+
+// Wax & fragrance table for common container sizes (soy, 90% fill, 8% fragrance load).
+const waxRows = [4, 6, 8, 10, 12, 16].map((oz) => {
+  const c = candle({ units: 'imperial', capacity: oz, fillPct: 90, density: 0.86, loadPct: 8, count: 12 });
+  return `<tr><td>${oz} fl oz (${Math.round(oz * 29.5735)} ml)</td><td>${c.waxOz} oz (${Math.round(c.waxG)} g)</td><td>${c.fragOz} oz (${Math.round(c.fragG)} g)</td><td>${c.batchWaxLb} lb</td></tr>`;
+}).join('');
 
 const tool = (slug, text) => `<a href="${R}tools/${slug}/">${text}</a>`;
 const guide = (slug, text) => `<a href="${R}guides/${slug}/">${text}</a>`;
@@ -413,5 +420,38 @@ ${tryIt('maker-hourly-rate-calculator', 'Calculate your hourly rate')}`,
 <p>Compare the expected profit with the total hours, including setup, travel and packdown. A fair that pays $8 an hour might still be worth it for new email sign-ups, custom orders and shop introductions. Just make that decision deliberately.</p>
 ${tryIt('craft-fair-break-even-calculator', 'Find your craft fair break-even')}`,
     faq: [{ q: 'What sells best at craft fairs?', a: 'Items under about $30 that make easy gifts and can be understood at a glance usually sell fastest. Higher-priced work sells too, but often benefits from a conversation and a business card for a later online purchase.' }],
+  },
+  /* ------------------------------------------------------------ */
+  {
+    slug: 'how-much-wax-for-a-candle',
+    title: 'How Much Wax for a Candle? 4, 8, 12 & 16 oz Chart',
+    h1: 'How much wax do I need for a candle?',
+    description: 'How much soy wax and fragrance oil you need for 4, 6, 8, 10, 12 and 16 oz candles, with the formula, a chart and batch amounts for 12 candles.',
+    minutes: 5,
+    tool: 'candle-cost-calculator',
+    body: `
+<p class="lede">The short answer: wax weighs less than water, so a container holds less wax by weight than its fluid-ounce size suggests. An 8 fl oz jar needs about 5.7 oz of soy wax plus 0.46 oz of fragrance oil.</p>
+<h2>The formula</h2>
+<div class="formula"><p>Fill weight = jar capacity (fl oz) × fill level × 0.86</p><p>Wax = fill weight ÷ (1 + fragrance load)</p><p>Fragrance oil = wax × fragrance load</p></div>
+<p>0.86 is the approximate weight in ounces of one fluid ounce of soy wax. Use about 0.88 for coconut blends and 0.96 for beeswax. The fragrance load is a decimal: 8% = 0.08.</p>
+<h2>Wax and fragrance chart</h2>
+<p>Soy wax, filled to 90% of the jar’s brim capacity, 8% fragrance load:</p>
+<table>
+<thead><tr><th>Jar capacity</th><th>Wax per candle</th><th>Fragrance oil per candle</th><th>Wax for 12 candles</th></tr></thead>
+<tbody>${waxRows}</tbody></table>
+<p>Different fill level, wax or fragrance load? The <a href="${R}tools/candle-cost-calculator/">candle cost calculator</a> works out any combination, in ounces or grams, and adds up the cost per candle.</p>
+<h2>Measure your jar, not the label</h2>
+<p>Jars are often sold by a nominal size that does not match what they hold. Fill the empty jar with water to the brim, pour it into a measuring jug, and use that number. Then weigh wax and fragrance on a scale; do not measure them by volume.</p>
+<h2>Tips</h2>
+<ul>
+<li>Melt about 5–10% more wax than the chart shows for each batch. Some stays in the pouring pitcher.</li>
+<li>Stay within your wax’s maximum fragrance load, and test-burn every new wick, jar and fragrance combination before selling.</li>
+<li>Write down the amounts that worked for each jar so every batch is consistent.</li>
+</ul>
+${tryIt('candle-cost-calculator', 'Work out wax, fragrance & cost')}`,
+    faq: [
+      { q: 'How much wax do I need for a 16 oz candle?', a: 'A 16 fl oz jar filled to 90% takes about 11.5 oz of soy wax and 0.9 oz of fragrance oil at an 8% load. Measure your jar with water first, as real capacities vary.' },
+      { q: 'How many candles does a 10 lb bag of wax make?', a: 'About 28 candles in 8 fl oz jars (5.7 oz of wax each, at 90% fill and 8% fragrance load), before allowing for wax left in the pitcher.' },
+    ],
   },
 ];
