@@ -133,12 +133,12 @@ export function toolPage(t) {
   const sum = m ? `<a class="mobile-sum" href="#res-h" data-mobile-sum><span class="mobile-sum-k">${m[1]}</span><span class="mobile-sum-v" data-out="${m[2]}" data-fmt="${m[3]}">-</span><span class="mobile-sum-go">Details ↓</span></a>` : '';
   return `${sum}
 <section class="tool-hero wrap">
-  <p class="eyebrow">${icon(toolBySlug(t.slug).icon)} Free calculator · Updated ${config.updatedLabel}</p>
+  <p class="eyebrow">${icon(toolBySlug(t.parent || t.slug).icon)} Free calculator · Updated ${config.updatedLabel}</p>
   <h1>${t.h1}</h1>
   <p class="lede">${t.lede}</p>
 </section>
 <div class="wrap tool-grid">
-  <form class="calc" data-tool="${t.tool}" novalidate aria-label="${esc(t.h1)} inputs">
+  <form class="calc" data-tool="${t.tool}"${t.key ? ` data-key="${t.key}"` : ''} novalidate aria-label="${esc(t.h1)} inputs">
     ${t.form}
   </form>
   <aside class="results" aria-labelledby="res-h">

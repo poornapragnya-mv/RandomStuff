@@ -8,6 +8,7 @@ import config from './config.mjs';
 import { layout, esc, R } from './src/layout.mjs';
 import { toolPage, toolLd } from './src/form.mjs';
 import { tools } from './src/tools.mjs';
+import { etsyCountryTools, etsyCountryLinks } from './src/etsy-countries.mjs';
 import { guides } from './src/guides.mjs';
 import { pages, resourcesBody, privacyBody } from './src/pages.mjs';
 import { faqHtml, workbookCta, adSlot, icon, toolBySlug } from './src/layout.mjs';
@@ -58,14 +59,16 @@ for (const p of pages) {
   write(page);
 }
 
-// Tools
-for (const t of tools) {
+// Tools (+ country variants of the Etsy calculator)
+const countryLinks = `<h2>Etsy fee calculator by country</h2><p>Pages preset to each country\u2019s fees and currency: ${etsyCountryLinks.map((c) => `<a href="${R}tools/${c.slug}/">${c.name}</a>`).join(' · ')}</p>`;
+for (const t0 of [...tools, ...etsyCountryTools]) {
+  const t = t0.slug === 'etsy-fee-calculator' ? { ...t0, content: t0.content + countryLinks } : t0;
   write({
     path: `tools/${t.slug}/`,
     title: t.title,
     ogTitle: t.h1,
     description: t.description,
-    crumbs: [{ name: 'Home', path: '' }, { name: 'Calculators', path: 'tools/' }, { name: toolBySlug(t.slug).short, path: `tools/${t.slug}/` }],
+    crumbs: [{ name: 'Home', path: '' }, { name: 'Calculators', path: 'tools/' }, { name: t.crumb || toolBySlug(t.slug).short, path: `tools/${t.slug}/` }],
     jsonLd: [toolLd(t)],
     faq: t.faq,
     bodyClass: 'tool',

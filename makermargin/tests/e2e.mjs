@@ -177,6 +177,13 @@ await page.selectOption('select[name=country]', 'GB');
 await page.selectOption('select[name=country]', 'CA');
 (await page.locator('[data-country-note]').isVisible()) ? ok('Canada note shown') : fail('Canada note');
 
+// Country page: UK preset, separate saved state from the main Etsy page.
+// £25 + £3.20 shipping = 28.20; fees .16 + 1.833 + (1.128 + .20) + .135 = 3.46; profit 28.20 - 3.46 - (7 + 3.10 + .80) = 13.84
+await page.goto(site + 'tools/etsy-fee-calculator-uk/');
+await expect('UK page total fees', '[data-out=totalFees]', '£3.46');
+await expect('UK page profit', '[data-out=profit]', '£13.84');
+(await page.content()).includes('£3.46 (12.3%)') ? ok('UK worked example matches calculator') : fail('UK worked example mismatch');
+
 // Candle units round trip
 await page.goto(site + 'tools/candle-cost-calculator/');
 await page.click('[data-reset]');

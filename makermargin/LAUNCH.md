@@ -64,7 +64,7 @@ Apply when the site has steady organic traffic (typically a few hundred visits a
 | Cluster | Target queries | Page |
 |---|---|---|
 | Handmade pricing | how to price handmade items, handmade pricing formula, craft pricing calculator | tool + guide |
-| Etsy fees | etsy fee calculator [country], how much does etsy take, etsy fees 2026 | tool + guide |
+| Etsy fees | etsy fee calculator [country], how much does etsy take, etsy fees 2026 | tool + guide + 9 country pages |
 | Crochet | crochet pricing calculator, how much to charge for crochet blanket | tool + guide |
 | Candles | candle cost calculator, how much wax for 8 oz candle, how to price candles | tool + guide |
 | Resin | epoxy resin calculator, how much resin do I need, resin for river table | tool + guide |
@@ -106,7 +106,7 @@ Rules: one account per platform (yours), follow each community's self-promotion 
 |---|---|---|
 | 1–3 | Go live | Enable Pages, Search Console and Bing, request indexing. Create Payhip and list the Pro Workbook. Create a Pinterest business account. |
 | 4–10 | First users | 1 helpful community post every 2 days (section 5). 10 pins. Collect feedback on what's confusing and fix it within 24h. Apply to 2–3 affiliate programs. |
-| 11–17 | Content depth | Add long-tail pages built from real questions: "how much to charge for a crochet blanket", "how much wax for a 16 oz candle", "Etsy fees UK", "Etsy fees Canada", "Etsy fees Australia" (country fee pages are quick to build from existing data). Add a soap cost calculator (cost only, no lye maths) and a jewelry pricing calculator. |
+| 11–17 | Content depth | Add long-tail pages built from real questions: "how much to charge for a crochet blanket", "how much wax for a 16 oz candle". (✅ Done early: Etsy fee calculator pages for 9 seller countries.) Add a soap cost calculator (cost only, no lye maths) and a jewelry pricing calculator. |
 | 18–24 | Conversion | Add a "download the workbook" prompt after a product is saved. Test $9 vs $12 on Payhip. Add a free email list (e.g. a free newsletter tier) offering a "fee change alert", the best retention hook for this audience. |
 | 25–30 | Review & double down | Search Console: which queries get impressions at positions 8–20 → improve those pages. Check which tool gets used most → build its sibling (e.g. candle → wax melt / soap). Product Hunt launch. |
 

@@ -280,7 +280,7 @@ function initForm(form) {
   if (!def) return;
   const isQuick = name === 'quick';
   const scope = isQuick ? form : document;
-  const key = `tool:${name}`;
+  const key = `tool:${form.dataset.key || name}`;
 
   // Default rows
   form.querySelectorAll('[data-rows]').forEach((box) => setRows(box, JSON.parse(box.dataset.default || '[]')));
