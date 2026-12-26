@@ -104,7 +104,7 @@ Rules: one account per platform (yours), follow each community's self-promotion 
 
 | Days | Focus | Actions |
 |---|---|---|
-| 1–3 | Go live | ✅ Pages enabled (26 Dec). Search Console and Bing, request indexing. Create Payhip and list the Pro Workbook. Create a Pinterest business account. |
+| 1–3 | Go live | ✅ Pages enabled (26 Dec). ✅ All 41 URLs submitted to Bing/Yandex via IndexNow (26 Dec; key file in `static/`). Search Console and Bing, request indexing. Create Payhip and list the Pro Workbook. Create a Pinterest business account. |
 | 4–10 | First users | 1 helpful community post every 2 days (section 5). 10 pins. Collect feedback on what's confusing and fix it within 24h. Apply to 2–3 affiliate programs. |
 | 11–17 | Content depth | Add long-tail pages built from real questions: "how much to charge for a crochet blanket", "how much wax for a 16 oz candle". (✅ Done early: Etsy fee calculator pages for 9 seller countries.) (✅ Done early: soap cost calculator (cost only, no lye maths), jewelry pricing calculator, and a wax-per-jar chart guide.) |
 | 18–24 | Conversion | (✅ Done: workbook prompt after a product is saved.) Test $9 vs $12 on Payhip. Add a free email list (e.g. a free newsletter tier) offering a "fee change alert", the best retention hook for this audience. |
