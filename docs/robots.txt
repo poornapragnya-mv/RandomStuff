@@ -1,4 +1,2 @@
 User-agent: *
-Allow: /
-
-Sitemap: https://poornapragnya-mv.github.io/RandomStuff/sitemap.xml
+Disallow: /
